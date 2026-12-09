@@ -10,6 +10,39 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
+  /* ---------- Smooth Scroll Reveal (with reliable mobile fallback) ---------- */
+  const revealEls = Array.from(document.querySelectorAll('.reveal'));
+  const checkReveal = () => {
+    const triggerBottom = window.innerHeight + 60;
+    revealEls.forEach((el) => {
+      if (el.classList.contains('is-visible')) return;
+      const rect = el.getBoundingClientRect();
+      if (rect.top <= triggerBottom) {
+        el.classList.add('is-visible');
+      }
+    });
+  };
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.01, rootMargin: '0px 0px 60px 0px' }
+    );
+    revealEls.forEach((el) => observer.observe(el));
+    window.addEventListener('scroll', checkReveal, { passive: true });
+    window.addEventListener('resize', checkReveal, { passive: true });
+    checkReveal();
+  } else {
+    revealEls.forEach((el) => el.classList.add('is-visible'));
+  }
+
   /* ---------- Mega Menu Dropdowns ---------- */
   const triggers = document.querySelectorAll('.nav-trigger');
   const menus = document.querySelectorAll('.mega-menu');
@@ -70,13 +103,13 @@
       const ver = btn.getAttribute('data-version-btn');
       document.querySelectorAll('[data-version-row]').forEach((row) => {
         row.classList.remove('is-active');
-        const badge = row.querySelector('.badge-emerald, .badge-muted');
+        const badge = row.querySelector('.status-pill-ok, .badge-muted');
         const actionBtn = row.querySelector('[data-version-btn]');
         const rowVer = actionBtn ? actionBtn.getAttribute('data-version-btn') : '';
         if (rowVer === ver) {
           row.classList.add('is-active');
           if (badge) {
-            badge.className = 'badge-emerald';
+            badge.className = 'status-pill-ok';
             badge.textContent = 'Faol';
           }
           if (actionBtn) actionBtn.textContent = 'Faol';
@@ -85,7 +118,7 @@
             badge.className = 'badge-muted';
             badge.textContent = 'Arxiv';
           }
-          if (actionBtn) actionBtn.textContent = 'Tiklash';
+          if (actionBtn) actionBtn.textContent = 'Yoqish';
         }
       });
     });
@@ -93,8 +126,8 @@
 
   const heroPromptAnswer = document.getElementById('heroPromptAnswer');
   const heroPrompts = {
-    stress: '<strong>Python fakt:</strong> Tushum −20% shokida DSCR = <span class="mono">1.42x</span> (≥ 1.10x talabidan o‘tdi).',
-    limit: '<strong>Annuitet limiti:</strong> DSCR ≥ 1.25x va Debt/EBITDA ≤ 3.5x shartida maks. limit = <span class="mono">$285,000</span>.'
+    stress: 'Tushum <strong>−20%</strong> tushganda ham DSCR <span class="mono">1.42x</span> darajada qoladi (minimal 1.10x dan yuqori).',
+    limit: 'DSCR ≥ 1.25x va Debt/EBITDA ≤ 3.5x talabida maksimal xavfsiz limit: <span class="mono">$285,000</span>.'
   };
 
   document.querySelectorAll('[data-hero-prompt]').forEach((chip) => {
@@ -108,55 +141,54 @@
     });
   });
 
-  /* ---------- Platform Node Inspector ---------- */
+  /* ---------- Platform Node Visual Summary (Clean Executive Cards) ---------- */
   const nodeData = {
     input: {
-      title: 'STEP 01 · 1C 8.3 Oborotka & Bank Ko‘chirmasi',
-      badge: 'Python Parser',
-      code: `{
-  "source": "1C_8.3_oborotka.xlsx",
-  "columns": ["schyot", "nomi", "bosh_D_K", "davr_D_K", "oxir_D_K"],
-  "bank_statement": "12_oy_aylanma.csv",
-  "loan_request": { "amount": 250000, "rate": "22%", "term": "36 oy" }
-}`
+      title: '1-qadam · 1C 8.3 va bank ma’lumotlarini yuklash',
+      badge: '1 daqiqa',
+      desc: 'Foydalanuvchi 1C oborotkasini, 12 oylik bank ko‘chirmasini va kredit so‘rovining 4 ta asosiy parametrini kiritadi.',
+      chips: [
+        { k: 'Kirish fayli', v: '1C 8.3 (.xlsx / .csv)' },
+        { k: 'Bank tahlili', v: '12 oylik aylanma' },
+        { k: 'Kredit so‘rovi', v: 'Summa · Foiz · Muddat' }
+      ]
     },
     acca: {
-      title: 'STEP 02 · ACCA Engine (21-sonli BHMS → MHXS)',
+      title: '2-qadam · 21-sonli BHMS dan MHXS ga o‘tkazish',
       badge: 'Balans: 0.00% ✓',
-      code: `{
-  "mapping_table": "bhms_to_ifrs_map.json",
-  "PPE_IAS16": "0100 ($610k) - 0200 ($127.6k) = $482,400",
-  "total_assets": 890000,
-  "liabilities_plus_equity": 890000,
-  "validation_diff_pct": 0.00
-}`
+      desc: 'Tizim schyotlarni xalqaro P&L, Balans va Cash Flow qatorlariga yig‘adi hamda aktiv-passiv tengligini tekshiradi.',
+      chips: [
+        { k: 'Standart', v: 'MHXS & Yangi MHMS' },
+        { k: 'Validatsiya', v: '±0.1% aniqlik nazorati' },
+        { k: 'Audit Trail', v: '1C manba schyotlari' }
+      ]
     },
     cfa: {
-      title: 'STEP 03 · Deterministik CFA Scoring & Altman Z\'\'-Score',
+      title: '3-qadam · 0–1000 CFA Skoring va Stress-Test',
       badge: '765 / 1000 · A−',
-      code: `{
-  "cfa_ratios_400": 312,
-  "stress_test_250": { "rev_minus_20_dscr": 1.38, "rate_plus_3_dscr": 1.49 },
-  "altman_z_double_prime": 6.14,
-  "bank_alt_signals_150": { "cv_revenue": 0.14, "top1_buyer_pct": 24.0 }
-}`
+      desc: 'Aniq formulalar asosida DSCR, Debt/EBITDA, Altman Z\'\'-Score hamda sotuv −20% / foiz +3% shoklari hisoblanadi.',
+      chips: [
+        { k: 'Koeffitsiyentlar', v: '40% og‘irlik (DSCR 1.68x)' },
+        { k: 'Stress-Test', v: '25% og‘irlik (O‘tdi ✓)' },
+        { k: 'Altman Z\'\'', v: '6.14 · Xavfsiz zona' }
+      ]
     },
     output: {
-      title: 'STEP 04 · Bank-Ready Credit Memo & Maksimal Limit',
-      badge: 'WeasyPrint PDF',
-      code: `{
-  "decision": "TASDIQLASH (Standart shartlar)",
-  "rating": "A-",
-  "max_safe_limit_usd": 220000,
-  "constraints": "DSCR >= 1.25x AND Debt/EBITDA <= 3.5x",
-  "llm_role": "Faqat Credit Memo matni va tavsiyalar (nol arifmetika)"
-}`
+      title: '4-qadam · Bank-Ready Credit Memo va Limit',
+      badge: 'Tayyor PDF',
+      desc: 'Bank kredit qo‘mitasi uchun asoslangan xulosa va maksimal xavfsiz kredit summasi avtomatik chiqariladi.',
+      chips: [
+        { k: 'Qaror tavsiyasi', v: 'Tasdiqlash (A−)' },
+        { k: 'Maks. xavfsiz limit', v: '$220,000' },
+        { k: 'Hujjat formati', v: 'Credit Memo PDF' }
+      ]
     }
   };
 
   const inspectorTitle = document.getElementById('inspectorTitle');
   const inspectorBadge = document.getElementById('inspectorBadge');
-  const inspectorCode = document.getElementById('inspectorCode');
+  const inspectorDesc = document.getElementById('inspectorDesc');
+  const inspectorChips = document.getElementById('inspectorChips');
 
   document.querySelectorAll('[data-node]').forEach((nodeBtn) => {
     nodeBtn.addEventListener('click', () => {
@@ -167,15 +199,20 @@
       nodeBtn.classList.add('is-selected');
       if (inspectorTitle) inspectorTitle.textContent = info.title;
       if (inspectorBadge) inspectorBadge.textContent = info.badge;
-      if (inspectorCode) inspectorCode.textContent = info.code;
+      if (inspectorDesc) inspectorDesc.textContent = info.desc;
+      if (inspectorChips) {
+        inspectorChips.innerHTML = info.chips
+          .map((c) => `<div class="ins-chip"><span>${c.k}</span><strong>${c.v}</strong></div>`)
+          .join('');
+      }
     });
   });
 
   /* ---------- Stress-Test Widget in Platform Bento ---------- */
   const stressScenarios = {
-    base: { dscr: '1.68x', dscrW: '78%', debt: '2.10x', debtW: '52%', status: 'Holat: Minimal 1.10x shartidan o‘tdi ✓', warn: false },
-    rev: { dscr: '1.22x', dscrW: '54%', debt: '2.85x', debtW: '72%', status: 'Holat: −20% shokida ham 1.10x dan yuqori ✓', warn: false },
-    rate: { dscr: '1.49x', dscrW: '68%', debt: '2.10x', debtW: '52%', status: 'Holat: +3% foiz shokida barqaror ✓', warn: false }
+    base: { dscr: '1.68x', dscrW: '78%', debt: '2.10x', debtW: '52%', status: 'Minimal 1.10x talabidan o‘tdi ✓', warn: false },
+    rev: { dscr: '1.22x', dscrW: '54%', debt: '2.85x', debtW: '72%', status: '−20% tushum shokida ham barqaror ✓', warn: false },
+    rate: { dscr: '1.49x', dscrW: '68%', debt: '2.10x', debtW: '52%', status: '+3% foiz shokida ham qarzni qoplaydi ✓', warn: false }
   };
 
   const sDscrBar = document.getElementById('stressDscrBar');
@@ -237,12 +274,21 @@
     });
   });
 
-  /* ---------- LIVE DETERMINISTIC CFA SCORING SIMULATOR ---------- */
+  /* ---------- LIVE DETERMINISTIC CFA CALCULATOR ---------- */
   const simAmount = document.getElementById('simAmount');
   const simRate = document.getElementById('simRate');
   const simTerm = document.getElementById('simTerm');
   const simShockRev = document.getElementById('simShockRev');
   const simShockRate = document.getElementById('simShockRate');
+
+  const updateSliderFill = (input) => {
+    if (!input) return;
+    const min = Number(input.min);
+    const max = Number(input.max);
+    const val = Number(input.value);
+    const pct = ((val - min) / (max - min)) * 100;
+    input.style.background = `linear-gradient(to right, #3A6EC0 0%, #3A6EC0 ${pct}%, #E2E8F0 ${pct}%, #E2E8F0 100%)`;
+  };
 
   const annualPayment = (principal, annualRateDec, months) => {
     if (principal <= 0 || months <= 0) return 0;
@@ -263,16 +309,19 @@
   const runSimulator = () => {
     if (!simAmount || !simRate || !simTerm) return;
 
+    updateSliderFill(simAmount);
+    updateSliderFill(simRate);
+    updateSliderFill(simTerm);
+
     const reqAmount = Number(simAmount.value);
     const baseRatePct = Number(simRate.value);
     const termMonths = Number(simTerm.value);
     const shockRev = simShockRev ? simShockRev.checked : false;
     const shockRate = simShockRate ? simShockRate.checked : false;
 
-    // Baseline company financials (from deterministic 1C sample)
     const baseRevenue = 1700000;
     const baseVarCost = 980000;
-    const baseFixedCost = 410000; // base EBITDA = 310,000
+    const baseFixedCost = 410000;
     const depreciation = 55000;
     const existingDebt = 140000;
     const existingAnnualDebtService = 46000;
@@ -282,7 +331,6 @@
     const totalAssets = 890000;
     const baseLiabilities = 350000;
 
-    // Apply shocks exactly per TZ (Ssenariy A: rev -20%, varCost -20%, fixed unchanged; Ssenariy B: rate +3%)
     const revFactor = shockRev ? 0.80 : 1.0;
     const effectiveRate = (baseRatePct + (shockRate ? 3 : 0)) / 100;
 
@@ -298,7 +346,6 @@
     const totalDebt = existingDebt + reqAmount;
     const debtToEbitda = ebitda > 0 ? totalDebt / ebitda : 9.99;
 
-    // Altman Z''-Score: 3.25 + 6.56 X1 + 3.26 X2 + 6.72 X3 + 1.05 X4
     const totalLiabilities = baseLiabilities + reqAmount;
     const x1 = workingCapital / totalAssets;
     const x2 = retainedEarnings / totalAssets;
@@ -306,8 +353,6 @@
     const x4 = equity / totalLiabilities;
     const zScore = 3.25 + (6.56 * x1) + (3.26 * x2) + (6.72 * x3) + (1.05 * x4);
 
-    // Score blocks (total 1000)
-    // 1) CFA Ratios (400)
     let cfaPts = 0;
     if (dscr >= 1.5) cfaPts += 170;
     else if (dscr >= 1.25) cfaPts += 130;
@@ -323,7 +368,6 @@
     cfaPts += ebitdaMargin >= 0.16 ? 100 : ebitdaMargin >= 0.11 ? 75 : 40;
     cfaPts = Math.min(400, Math.round(cfaPts));
 
-    // 2) Stress-Test (250) — evaluate both Scenario A & Scenario B on base inputs
     const ebitdaA = (baseRevenue * 0.8) - (baseVarCost * 0.8) - baseFixedCost;
     const taxA = Math.max(0, (ebitdaA - depreciation) * 0.15);
     const dsBase = existingAnnualDebtService + annualPayment(reqAmount, baseRatePct / 100, termMonths);
@@ -339,17 +383,13 @@
     else if (dscrStressB >= 1.0) stressPts = 115;
     else stressPts = 45;
 
-    // 3) Altman Z''-Score (200)
     let zPts = 45;
     if (zScore > 5.85) zPts = 185;
     else if (zScore >= 4.15) zPts = 135;
 
-    // 4) Alternative Bank Signals (150) — steady sample baseline
     const altPts = 115;
-
     const totalScore = Math.min(1000, cfaPts + stressPts + zPts + altPts);
 
-    // Rating & Decision per TZ
     let grade = 'CCC';
     let decision = 'Rad etish + Yaxshilash rejasi';
     let decisionClass = 'is-red';
@@ -363,17 +403,15 @@
       decisionClass = '';
     } else if (totalScore >= 500) {
       grade = 'BB';
-      decision = 'Qo‘lda ko‘rib chiqish (Kamaytirilgan limit)';
+      decision = 'Qo‘lda ko‘rib chiqish';
       decisionClass = 'is-warn';
     }
 
-    // Max safe credit limit: DSCR >= 1.25x AND Debt/EBITDA <= 3.5x
     const cashAvailForDebt = Math.max(0, (ebitda - incomeTax) / 1.25 - existingAnnualDebtService);
     const limitByDscr = maxPrincipalForAnnualCap(cashAvailForDebt, effectiveRate, termMonths);
     const limitByLeverage = Math.max(0, (ebitda * 3.5) - existingDebt);
     const maxSafeLimit = Math.max(0, Math.round(Math.min(limitByDscr, limitByLeverage) / 5000) * 5000);
 
-    // Update DOM
     const fmtUsd = (n) => '$' + Math.round(n).toLocaleString('en-US');
     document.getElementById('simAmountVal').textContent = fmtUsd(reqAmount);
     document.getElementById('simRateVal').textContent = `${baseRatePct}%`;
@@ -389,7 +427,7 @@
     document.getElementById('simDscrHint').textContent = dscr >= 1.5 ? 'Ideal (≥ 1.50x)' : dscr >= 1.25 ? 'Qabul qilinadi (≥ 1.25x)' : 'Xavfli (< 1.25x)';
     document.getElementById('simDebtEbitda').textContent = `${debtToEbitda.toFixed(2)}x`;
     document.getElementById('simZScore').textContent = zScore.toFixed(2);
-    document.getElementById('simZHint').textContent = zScore > 5.85 ? 'Xavfsiz (> 5.85)' : zScore >= 4.15 ? 'Kulrang zona (4.15–5.85)' : 'Yuqori xavf (< 4.15)';
+    document.getElementById('simZHint').textContent = zScore > 5.85 ? 'Xavfsiz (> 5.85)' : zScore >= 4.15 ? 'Kulrang zona' : 'Yuqori xavf';
     document.getElementById('simMaxLimit').textContent = fmtUsd(maxSafeLimit);
 
     document.getElementById('valCfa').textContent = String(cfaPts);
@@ -473,7 +511,7 @@
       if (demoSuccess) {
         const msg = document.getElementById('demoSuccessMsg');
         if (msg) {
-          msg.textContent = `Rahmat, ${name}! Sizning (${contact}) aloqa ma’lumotingiz qabul qilindi. 1 ish kuni ichida anonimlashtirilgan 1C pilot muhiti va namuna Credit Memo PDF yuboriladi.`;
+          msg.textContent = `Rahmat, ${name}! (${contact}) bo‘yicha so‘rovingiz qabul qilindi. 1 ish kuni ichida bog‘lanamiz.`;
         }
         demoSuccess.hidden = false;
       }
@@ -485,28 +523,28 @@
   const articles = {
     pq282: {
       cat: 'REGULYATSIYA · PQ–282',
-      title: '2027-yil 1-yanvar: PQ–282 asosida PIE va KOB qanday hisobotga o‘tadi?',
-      body: `<p>O‘zbekiston Respublikasi Prezidentining <strong>2025-yil 15-sentabrdagi PQ–282-son qarori</strong> mamlakatda Jamoat ahamiyatiga ega tashkilotlar (PIE) elektron reyestrini joriy etdi.</p>
-             <p><strong>2027-yil 1-yanvardan</strong> boshlab PIE toifasiga kiruvchi kompaniyalar to‘g‘ridan-to‘g‘ri <strong>MHXS (IFRS)</strong> asosida hisob yuritishga, qolgan kichik va o‘rta bizneslar esa eski BHMS o‘rniga xalqaro andozalarga moslashtirilgan yangi <strong>MHMS (NSFO)</strong> ga o‘tadi.</p>
-             <p>FinBridge AI 1C 8.3 dagi 21-sonli BHMS schyotlarini avtomatik mapping qilib, auditorlik firmalari (176+) va bizneslarning o‘tish xarajatini bir necha barobar qisqartiradi.</p>`
+      title: '2027-yil 1-yanvar: PIE va bizneslar qanday hisobotga o‘tadi?',
+      body: `<p>O‘zbekiston Respublikasi Prezidentining <strong>2025-yil 15-sentabrdagi PQ–282-son qarori</strong> asosida Jamoat ahamiyatiga ega tashkilotlar (PIE) elektron reyestri joriy etildi.</p>
+             <p><strong>2027-yil 1-yanvardan</strong> boshlab PIE tashkilotlar to‘g‘ridan-to‘g‘ri <strong>MHXS (IFRS)</strong> ga, qolgan bizneslar esa eski BHMS o‘rniga xalqaro talablarga mos yangi <strong>MHMS</strong> ga o‘tadi.</p>
+             <p>FinBridge AI 1C dagi 21-sonli BHMS schyotlarini avtomatik mapping qilib, auditorlar va bizneslarning vaqtini haftalardan 10 daqiqagacha qisqartiradi.</p>`
     },
     hybrid: {
-      cat: 'ARXITEKTURA · DETERMINISTIK PYTHON',
-      title: 'Nega moliyaviy skoringda AI hech qachon arifmetika hisoblamasligi kerak?',
-      body: `<p>Excel oborotkani to‘g‘ridan-to‘g‘ri til modeliga (LLM) yuklab "balans va DSCR ni hisoblab ber" deyish — bank amaliyotida eng katta xavf manbai, chunki LLM ehtimoliy tokenlar asosida arifmetik xatoga yo‘l qo‘yishi mumkin.</p>
-             <p>FinBridge AI da barcha raqamlar, balans tengligi (±0.1%), DSCR, Debt/EBITDA, Altman Z''-Score va annuitet limiti <strong>100% Python (pandas/numpy)</strong> da hisoblanadi.</p>
-             <p>LLM (Structured JSON) esa faqat bazada topilmagan noodatiy 1C schyotini taxmin qilish (auditor tasdig‘i bilan) va tayyor Python raqamlaridan Bank-Ready Credit Memo yozish uchun ishlatiladi.</p>`
+      cat: 'ARXITEKTURA · XAVFSIZLIK',
+      title: 'Nega AI moliyada raqamlarni taxmin qilmasligi kerak?',
+      body: `<p>Buxgalteriya faylini oddiy chat-botga yuklab balans yoki kredit koeffitsiyentlarini hisoblatish bank amaliyotida katta xavf tug‘diradi.</p>
+             <p>FinBridge AI da barcha raqamlar, balans tengligi (±0.1%), DSCR, Altman Z''-Score va kredit limiti <strong>100% aniq matematik formulalar</strong> orqali hisoblanadi.</p>
+             <p>Sun’iy intellekt esa faqat noma’lum schyot bo‘yicha taklif berish va tayyor raqamlar asosida tushunarli Credit Memo yozish uchun xizmat qiladi.</p>`
     },
     altman: {
-      cat: 'CFA METODOLOGIYA · KREDIT RISK',
-      title: 'Rivojlanayotgan bozorlar uchun Altman Z\'\'-Score va Stress-Test kalibrlash',
-      body: `<p>Xususiy kompaniyalarda bozor kapitallashuvi mavjud emasligi sababli FinBridge AI rivojlanayotgan bozorlar uchun standartlashtirilgan <strong>Altman Z''-Score</strong> formulasidan foydalanadi: <code class="mono">Z'' = 3.25 + 6.56 X1 + 3.26 X2 + 6.72 X3 + 1.05 X4</code>.</p>
-             <p>Bundan tashqari, har bir ariza ikki shokdan o‘tkaziladi: <strong>Tushum −20%</strong> (o‘zgaruvchan xarajatlar −20%, doimiy xarajat o‘zgarishsiz) va <strong>Foiz stavkasi +3%</strong>. Ikkala holatda ham DSCR ≥ 1.10x saqlansa, biznes qarz yukini ko‘tara oladi deb baholanadi.</p>`
+      cat: 'CFA SKORING · KREDIT RISK',
+      title: 'Xususiy kompaniyalarda defolt xavfini aniq o‘lchash',
+      body: `<p>Birjaga chiqmagan xususiy kompaniyalarni baholash uchun rivojlanayotgan bozorlarga moslashtirilgan <strong>Altman Z''-Score</strong> formulasidan foydalaniladi.</p>
+             <p>Bundan tashqari, har bir ariza ikki xil stress-testdan o‘tkaziladi: <strong>Tushum −20%</strong> tushishi va <strong>Foiz stavkasi +3%</strong> oshishi. Ikkala holatda ham DSCR ≥ 1.10x saqlansa, kredit xavfsiz hisoblanadi.</p>`
     }
   };
 
   document.querySelectorAll('[data-article]').forEach((card) => {
-    card.addEventListener('click', () => {
+    const openArticle = () => {
       const key = card.getAttribute('data-article');
       const data = articles[key];
       if (!data || !articleModal) return;
@@ -515,6 +553,13 @@
       document.getElementById('articleModalBody').innerHTML = data.body;
       articleModal.hidden = false;
       document.body.style.overflow = 'hidden';
+    };
+    card.addEventListener('click', openArticle);
+    card.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openArticle();
+      }
     });
   });
 })();

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FinBridge AI — Banklar va Bizneslar uchun AI MHXS va CFA Qarorlar Platformasi</title>
-  <meta name="description" content="1C 8.3 va bank ma’lumotlarini 10 daqiqada xalqaro MHXS (IFRS) hisobotiga va tushuntiriladigan 0–1000 CFA kredit qaroriga aylantiruvchi deterministik platforma." />
+  <title>FinBridge AI — Banklar va Bizneslar uchun AI MHXS va Kredit Qarorlari Platformasi</title>
+  <meta name="description" content="1C va bank ma’lumotlarini 10 daqiqada xalqaro MHXS hisobotiga va tushuntiriladigan kredit qaroriga aylantiruvchi platforma." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -25,7 +25,7 @@
         </svg>
         <span class="brand-text">
           <span class="brand-name">FINBRIDGE</span>
-          <span class="brand-sub">AI PLATFORM</span>
+          <span class="brand-sub">AI</span>
         </span>
       </a>
 
@@ -36,43 +36,29 @@
             <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
           <div class="mega-menu" id="menu-platform" hidden>
-            <div class="mega-grid">
-              <div class="mega-col">
-                <div class="mega-label">IKKI YADROLI DVIGATEL</div>
-                <a href="#platforma" class="mega-item" data-close-menu>
-                  <span class="mega-icon">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h10" stroke="#3A6EC0" stroke-width="2" stroke-linecap="round"/></svg>
-                  </span>
-                  <span>
-                    <strong>Doc &amp; IFRS Engine (ACCA)</strong>
-                    <small>1C 8.3 oborotka → 21-sonli BHMS dan MHXS/MHMS ga avtomatik mapping</small>
-                  </span>
-                </a>
-                <a href="#holatlar" class="mega-item" data-tab-jump="cfa" data-close-menu>
-                  <span class="mega-icon">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18" stroke="#3A6EC0" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="7" stroke="#3A6EC0" stroke-width="1.8"/></svg>
-                  </span>
-                  <span>
-                    <strong>CFA Scoring &amp; Decision Engine</strong>
-                    <small>0–1000 ball, Altman Z''-Score, Stress-test va Maksimal kredit limiti</small>
-                  </span>
-                </a>
-                <a href="#platforma" class="mega-item" data-close-menu>
-                  <span class="mega-icon">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="3" stroke="#16202C" stroke-width="1.8"/><path d="M8 12h8" stroke="#0F9D78" stroke-width="2" stroke-linecap="round"/></svg>
-                  </span>
-                  <span>
-                    <strong>On-Premise &amp; Air-Gapped</strong>
-                    <small>Bankning o‘z serverida ishlaydi — ma’lumot tashqi bulutga chiqmaydi</small>
-                  </span>
-                </a>
-              </div>
-              <div class="mega-featured">
-                <span class="pill-dark">QAT’IY QOIDA</span>
-                <h4>AI hech qachon arifmetika hisoblamaydi</h4>
-                <p>Barcha balans tengligi va CFA formulalarini deterministik Python (pandas/numpy) hisoblaydi. LLM faqat noma’lum schyot taklifi va Credit Memo yozadi.</p>
-                <a href="#simulyator" class="text-link-blue" data-tab-jump="simulator" data-close-menu>Jonli simulyatorni ochish →</a>
-              </div>
+            <div class="mega-col">
+              <div class="mega-label">ASOSIY IMKONIYATLAR</div>
+              <a href="#platforma" class="mega-item" data-close-menu>
+                <span class="mega-icon">1</span>
+                <span>
+                  <strong>MHXS Hisobot Yaratish</strong>
+                  <small>1C 8.3 dan 21-sonli BHMS ni xalqaro formatga avtomatik o‘tkazish</small>
+                </span>
+              </a>
+              <a href="#holatlar" class="mega-item" data-tab-jump="cfa" data-close-menu>
+                <span class="mega-icon">2</span>
+                <span>
+                  <strong>CFA Kredit-Skoring</strong>
+                  <small>0–1000 reyting, stress-test va xavfsiz kredit limiti hisobi</small>
+                </span>
+              </a>
+              <a href="#platforma" class="mega-item" data-close-menu>
+                <span class="mega-icon">3</span>
+                <span>
+                  <strong>Bank Serverida Ishlash</strong>
+                  <small>Ma’lumotlar tashqi bulutga chiqmasdan yopiq konturda ishlaydi</small>
+                </span>
+              </a>
             </div>
           </div>
         </div>
@@ -83,43 +69,34 @@
             <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
           <div class="mega-menu" id="menu-solutions" hidden>
-            <div class="mega-grid">
-              <div class="mega-col">
-                <div class="mega-label">FOYDALANUVCHILAR UCHUN</div>
-                <a href="#holatlar" class="mega-item" data-tab-jump="ifrs" data-close-menu>
-                  <span class="mega-icon">A</span>
-                  <span>
-                    <strong>Auditorlik firmalari (176+)</strong>
-                    <small>Excelda 2–4 hafta ketadigan MHXS transformatsiyasini 10 daqiqaga tushiring</small>
-                  </span>
-                </a>
-                <a href="#holatlar" class="mega-item" data-tab-jump="cfa" data-close-menu>
-                  <span class="mega-icon">B</span>
-                  <span>
-                    <strong>Tijorat banklari va MMTlar</strong>
-                    <small>35 bank va 142 MMT uchun korporativ kredit tahlilini 5–7 kundan 10 daqiqaga tezlashtiring</small>
-                  </span>
-                </a>
-                <a href="#holatlar" class="mega-item" data-tab-jump="memo" data-close-menu>
-                  <span class="mega-icon">P</span>
-                  <span>
-                    <strong>PIE va O‘rta biznes</strong>
-                    <small>2027-yilgi PQ–282 talabiga tayyorlik va bank uchun “Kredit Pasporti”</small>
-                  </span>
-                </a>
-              </div>
-              <div class="mega-featured">
-                <span class="pill-blue">JONLI VOSITA</span>
-                <h4>CFA Kredit-Skoring Simulyatori</h4>
-                <p>Kredit summasi, foiz va stress-test shoklarini o‘zgartirib, DSCR va Maksimal kredit limitini hoziroq tekshiring.</p>
-                <a href="#holatlar" class="text-link-blue" data-tab-jump="simulator" data-close-menu>Simulyatorga o‘tish →</a>
-              </div>
+            <div class="mega-col">
+              <div class="mega-label">KIMLAR UCHUN</div>
+              <a href="#holatlar" class="mega-item" data-tab-jump="ifrs" data-close-menu>
+                <span class="mega-icon">A</span>
+                <span>
+                  <strong>Auditorlik firmalari (176+)</strong>
+                  <small>2–4 haftalik transformatsiyani 10 daqiqagacha tezlashtiring</small>
+                </span>
+              </a>
+              <a href="#holatlar" class="mega-item" data-tab-jump="cfa" data-close-menu>
+                <span class="mega-icon">B</span>
+                <span>
+                  <strong>Tijorat banklari va MMTlar</strong>
+                  <small>Korporativ arizalarni 5–7 kundan 10 daqiqada tahlil qiling</small>
+                </span>
+              </a>
+              <a href="#holatlar" class="mega-item" data-tab-jump="simulator" data-close-menu>
+                <span class="mega-icon">K</span>
+                <span>
+                  <strong>Jonli CFA Kalkulyator</strong>
+                  <small>Kredit limiti va stress-testni hoziroq tekshirib ko‘ring</small>
+                </span>
+              </a>
             </div>
           </div>
         </div>
 
-        <a href="#hudud" class="nav-link">Bozor va PQ–282</a>
-        <a href="#tahlil" class="nav-link">Tahlil</a>
+        <a href="#hudud" class="nav-link">Bozor</a>
       </nav>
 
       <div class="nav-actions">
@@ -135,14 +112,14 @@
     <!-- Mobile Drawer -->
     <div class="mobile-drawer" id="mobileDrawer" hidden>
       <div class="mobile-drawer-links">
-        <a href="#platforma" data-close-mobile>Platforma arxitekturasi</a>
-        <a href="#holatlar" data-tab-jump="ifrs" data-close-mobile>MHXS Transformatsiya</a>
-        <a href="#holatlar" data-tab-jump="simulator" data-close-mobile>Jonli CFA Simulyator</a>
-        <a href="#hudud" data-close-mobile>O‘zbekiston &amp; MDH bozori</a>
-        <a href="#tahlil" data-close-mobile>Tahliliy maqolalar</a>
+        <a href="#platforma" data-close-mobile>Platforma</a>
+        <a href="#holatlar" data-tab-jump="ifrs" data-close-mobile>MHXS Hisobot</a>
+        <a href="#holatlar" data-tab-jump="simulator" data-close-mobile>Jonli Kalkulyator</a>
+        <a href="#hudud" data-close-mobile>Bozor va PQ–282</a>
+        <a href="#tahlil" data-close-mobile>Tahlillar</a>
       </div>
       <div class="mobile-drawer-footer">
-        <button type="button" class="btn-dark btn-full" data-open-demo data-close-mobile>20 daqiqalik demo band qilish →</button>
+        <button type="button" class="btn-dark btn-full" data-open-demo data-close-mobile>Demo so‘rash →</button>
       </div>
     </div>
   </header>
@@ -155,78 +132,106 @@
         <div class="announcement-wrap">
           <div class="announcement-pill">
             <span class="pill-dark">PQ–282 · 2027</span>
-            <span>PIE tashkilotlar 2027-yil 1-yanvardan majburiy MHXS ga, bizneslar yangi MHMS ga o‘tmoqda</span>
-            <a href="#hudud" class="text-link-blue">Bozor tahlili →</a>
+            <span>PIE tashkilotlar 2027-yildan majburiy MHXS ga o‘tmoqda</span>
+            <a href="#hudud" class="text-link-blue">Batafsil →</a>
           </div>
         </div>
 
         <div class="hero-header">
           <h1 class="hero-title">
-            Tijorat banklari va korporativ moliya uchun
-            <span class="accent-sky">AI MHXS va CFA qarorlar platformasi</span>
+            Banklar va korporativ moliya uchun
+            <span class="accent-sky">AI MHXS va kredit qarorlari platformasi</span>
           </h1>
           <div class="hero-sub">
             <p>
-              1C 8.3 oborotka va bank ko‘chirmalarini <strong>10 daqiqada</strong> to‘liq Audit Trail ga ega xalqaro MHXS hisobotiga hamda deterministik 0–1000 CFA kredit qaroriga aylantiramiz.
+              1C va bank ko‘chirmalarini <strong>10 daqiqada</strong> tayyor xalqaro MHXS hisobotiga hamda tushuntiriladigan 0–1000 CFA kredit qaroriga aylantiramiz.
             </p>
             <a href="#platforma" class="underlined-link">Qanday ishlashini ko‘rish ↓</a>
           </div>
         </div>
 
-        <!-- 4-Column Synapse-Style Product Bento Grid -->
-        <div class="hero-bento">
-          <!-- Col 1: Tall IFRS Engine Preview -->
-          <article class="hb-card hb-tall">
-            <div class="hb-ui-dark">
-              <div class="ui-top-row">
-                <span class="mono-tag">1C 8.3 → IFRS</span>
-                <span class="status-ok">● Balans: 0.00% farq</span>
+        <!-- 3-Column Airy Product Showcase Grid -->
+        <div class="hero-showcase">
+          <!-- Card 1: 1C -> MHXS -->
+          <article class="hs-card hs-surface">
+            <div class="hs-ui-card">
+              <div class="hs-ui-top">
+                <span class="eyebrow-inline">1C → MHXS HISOBOT</span>
+                <span class="status-pill-ok">Balans: 0.00% farq ✓</span>
               </div>
-              <div class="mapping-mini-list">
-                <div class="map-mini-row">
-                  <span class="mono">0100−0200</span>
-                  <span class="map-arrow">→</span>
-                  <span>PPE (IAS 16)</span>
-                  <strong class="mono">$482k</strong>
+              <div class="hs-rows">
+                <div class="hs-row">
+                  <span>Asosiy vositalar (IAS 16)</span>
+                  <strong class="mono">$482,400</strong>
                 </div>
-                <div class="map-mini-row">
-                  <span class="mono">2800–2900</span>
-                  <span class="map-arrow">→</span>
-                  <span>Inventories</span>
-                  <strong class="mono">$194k</strong>
+                <div class="hs-row">
+                  <span>Jami qarz majburiyatlari</span>
+                  <strong class="mono">$310,000</strong>
                 </div>
-                <div class="map-mini-row">
-                  <span class="mono">6800 / 7800</span>
-                  <span class="map-arrow">→</span>
-                  <span>Total Debt</span>
-                  <strong class="mono">$310k</strong>
-                </div>
-                <div class="map-mini-row">
-                  <span class="mono">9000–9100</span>
-                  <span class="map-arrow">→</span>
-                  <span>Gross Margin</span>
+                <div class="hs-row">
+                  <span>Yalpi foyda marjasi</span>
                   <strong class="mono">34.8%</strong>
                 </div>
               </div>
             </div>
-            <div class="hb-caption">
-              <h3>Hisobotga kamroq vaqt, kredit qaroriga ko‘proq aniqlik</h3>
-              <p>21-sonli BHMS dan MHXS ga avtomatik mapping</p>
+            <div class="hs-caption">
+              <h3>21-sonli BHMS dan xalqaro hisobotga</h3>
+              <p>Har bir qator ortidagi 1C schyotlari to‘liq ko‘rinadi</p>
             </div>
           </article>
 
-          <!-- Col 2: Two stacked white UI micro-cards -->
-          <div class="hb-stack">
-            <article class="hb-card hb-micro">
-              <div class="micro-head">
-                <span class="micro-eyebrow">RISK SIYOSATI VERSIYALARI</span>
-                <span class="pill-soft-blue">No-Code</span>
+          <!-- Card 2: 0-1000 CFA Rating -->
+          <article class="hs-card hs-stage-bg">
+            <div class="hs-ui-card">
+              <div class="hs-score-head">
+                <div>
+                  <span class="eyebrow-inline">CFA KREDIT REYTINGI</span>
+                  <div class="hs-score-val">
+                    <span class="mono big-num">765</span>
+                    <span class="denom">/ 1000</span>
+                    <span class="grade-pill">A−</span>
+                  </div>
+                </div>
+                <div class="hs-limit-box">
+                  <span>Maks. limit</span>
+                  <strong class="mono">$220,000</strong>
+                </div>
+              </div>
+              <div class="sparkline-box" aria-hidden="true">
+                <svg viewBox="0 0 260 62" fill="none" preserveAspectRatio="none">
+                  <path d="M4 50 C42 46, 62 36, 94 38 C126 40, 146 20, 178 24 C208 28, 228 12, 256 8" stroke="#3A6EC0" stroke-width="2.4" stroke-linecap="round"/>
+                  <path d="M4 50 C42 46, 62 36, 94 38 C126 40, 146 20, 178 24 C208 28, 228 12, 256 8 L256 60 L4 60 Z" fill="url(#sparkGrad)"/>
+                  <defs>
+                    <linearGradient id="sparkGrad" x1="0" y1="0" x2="0" y2="60" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#3A6EC0" stop-opacity="0.16"/>
+                      <stop offset="1" stop-color="#3A6EC0" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+              <div class="hs-mini-metrics">
+                <div><span>DSCR</span><strong class="mono">1.68x</strong></div>
+                <div><span>Altman Z''</span><strong class="mono">6.14 · Xavfsiz</strong></div>
+              </div>
+            </div>
+            <div class="hs-caption">
+              <h3>Raqamlar bilan asoslangan skoring</h3>
+              <p>Markaziy bank va auditorlar uchun shaffof baho</p>
+            </div>
+          </article>
+
+          <!-- Card 3: Stacked Interactive Controls -->
+          <div class="hs-stack">
+            <article class="hs-card hs-surface compact-card">
+              <div class="hs-ui-top">
+                <span class="eyebrow-inline">RISK SIYOSATI</span>
+                <span class="pill-soft-blue">Kodsiz</span>
               </div>
               <div class="version-list">
                 <div class="version-row is-active" data-version-row>
                   <div>
                     <strong class="mono">v2.4</strong>
-                    <span class="badge-emerald">Faol</span>
+                    <span class="status-pill-ok">Faol</span>
                     <small>DSCR ≥ 1.25x · Z'' &gt; 4.15</small>
                   </div>
                   <button type="button" class="btn-tiny" data-version-btn="v2.4">Faol</button>
@@ -235,205 +240,131 @@
                   <div>
                     <strong class="mono">v2.5</strong>
                     <span class="badge-muted">Qoralama</span>
-                    <small>Sotuv −20% shoki qat’iy</small>
+                    <small>Sotuv −20% stress-testi</small>
                   </div>
-                  <button type="button" class="btn-tiny" data-version-btn="v2.5">Faollashtirish</button>
+                  <button type="button" class="btn-tiny" data-version-btn="v2.5">Yoqish</button>
                 </div>
               </div>
-              <p class="micro-foot">Risk jamoangiz nazorati ostida tezkor yangilanish</p>
             </article>
 
-            <article class="hb-card hb-micro">
-              <div class="micro-head">
-                <span class="micro-eyebrow">AI CREDIT MEMO YORDAMCHISI</span>
-                <span class="badge-emerald">JSON</span>
+            <article class="hs-card hs-surface compact-card">
+              <div class="hs-ui-top">
+                <span class="eyebrow-inline">TEZKOR STRESS JAVOB</span>
               </div>
-              <div class="prompt-preview">
-                <div class="prompt-answer" id="heroPromptAnswer">
-                  <strong>Python fakt:</strong> Tushum −20% shokida DSCR = <span class="mono">1.42x</span> (≥ 1.10x talabidan o‘tdi).
-                </div>
-                <div class="prompt-chips">
-                  <button type="button" class="chip-btn is-selected" data-hero-prompt="stress">Sotuv −20% shoki?</button>
-                  <button type="button" class="chip-btn" data-hero-prompt="limit">Maks. limit qancha?</button>
-                </div>
+              <div class="prompt-answer" id="heroPromptAnswer">
+                Tushum <strong>−20%</strong> tushganda ham DSCR <span class="mono">1.42x</span> darajada qoladi (minimal 1.10x dan yuqori).
+              </div>
+              <div class="prompt-chips">
+                <button type="button" class="chip-btn is-selected" data-hero-prompt="stress">Sotuv −20% shoki?</button>
+                <button type="button" class="chip-btn" data-hero-prompt="limit">Maks. kredit limiti?</button>
               </div>
             </article>
           </div>
-
-          <!-- Col 3: Portfolio & CFA Scoring Pulse -->
-          <article class="hb-card hb-pulse">
-            <div class="pulse-top">
-              <div>
-                <span class="micro-eyebrow">CFA SKORING NATIJASI</span>
-                <div class="pulse-score">
-                  <span class="mono big-score">765</span>
-                  <span class="score-denom">/ 1000</span>
-                  <span class="grade-pill">A−</span>
-                </div>
-              </div>
-              <div class="pulse-limit">
-                <span>Xavfsiz limit</span>
-                <strong class="mono">$220,000</strong>
-              </div>
-            </div>
-
-            <div class="sparkline-box" aria-hidden="true">
-              <svg viewBox="0 0 260 72" fill="none" preserveAspectRatio="none">
-                <path d="M4 58 C38 52, 55 42, 85 45 C115 48, 138 24, 170 28 C202 32, 224 14, 256 10" stroke="#3A6EC0" stroke-width="2.4" stroke-linecap="round"/>
-                <path d="M4 58 C38 52, 55 42, 85 45 C115 48, 138 24, 170 28 C202 32, 224 14, 256 10 L256 70 L4 70 Z" fill="url(#sparkGrad)"/>
-                <defs>
-                  <linearGradient id="sparkGrad" x1="0" y1="0" x2="0" y2="70" gradientUnits="userSpaceOnUse">
-                    <stop stop-color="#3A6EC0" stop-opacity="0.18"/>
-                    <stop offset="1" stop-color="#3A6EC0" stop-opacity="0"/>
-                  </linearGradient>
-                </defs>
-              </svg>
-            </div>
-
-            <div class="signal-pills">
-              <div class="sig-row"><span>DSCR (Asosiy + Foiz)</span><strong class="mono ok">1.68x</strong></div>
-              <div class="sig-row"><span>Altman Z''-Score</span><strong class="mono ok">6.14 · Xavfsiz</strong></div>
-              <div class="sig-row"><span>Top-1 xaridor ulushi</span><strong class="mono warn">24% (&lt;40%)</strong></div>
-            </div>
-            <div class="hb-caption compact">
-              <h3>Har bir ball raqam bilan asoslanadi</h3>
-            </div>
-          </article>
-
-          <!-- Col 4: Executive Brief Card -->
-          <article class="hb-card hb-brief">
-            <div class="brief-phone">
-              <div class="brief-notch"></div>
-              <div class="brief-badge">FinBridge Brief · Bugun</div>
-              <div class="brief-notif">
-                <div class="notif-head">
-                  <span class="dot-blue"></span>
-                  <strong>Kredit Qo‘mitasi Hisoboti</strong>
-                </div>
-                <p>4 ta korporativ ariza MHXS ga o‘tkazildi. O‘rtacha tahlil vaqti: <strong class="mono">9.4 daq</strong>.</p>
-                <div class="notif-meta">
-                  <span class="mono">2 ta Tasdiq</span>
-                  <span class="mono">1 ta Tekshirish</span>
-                  <span class="mono">1 ta Rad</span>
-                </div>
-              </div>
-              <div class="brief-mini-card">
-                <span>On-Premise Node #01</span>
-                <strong class="mono">● 100% Lokal</strong>
-              </div>
-            </div>
-            <div class="hb-caption">
-              <h3>Rahbarlar uchun kundalik qisqa hisobot</h3>
-              <p>Bank portfeli va stress-test xulosasi bir ekranda</p>
-            </div>
-          </article>
         </div>
 
-        <!-- Institutional Marquee -->
+        <!-- Ecosystem Marquee -->
         <div class="trust-bar">
-          <div class="trust-label">O‘zbekiston va MDH moliya standartlari bilan mos</div>
+          <div class="trust-label">Mahalliy va xalqaro standartlar bilan mos</div>
           <div class="marquee-viewport">
             <div class="marquee-track">
               <span class="eco-pill">1C:Buxgalteriya 8.3</span>
               <span class="eco-pill">21-sonli BHMS</span>
               <span class="eco-pill">MHXS / IFRS</span>
-              <span class="eco-pill">Yangi MHMS (NSFO)</span>
+              <span class="eco-pill">Yangi MHMS</span>
               <span class="eco-pill">EHF / Soliq QQS</span>
-              <span class="eco-pill">KATM Kredit Byurosi</span>
+              <span class="eco-pill">KATM Byuro</span>
               <span class="eco-pill">MB Sandbox 2.0</span>
-              <span class="eco-pill">On-Premise Linux</span>
-              <!-- Duplicate for seamless loop -->
+              <span class="eco-pill">Bank ichki serveri</span>
               <span class="eco-pill" aria-hidden="true">1C:Buxgalteriya 8.3</span>
               <span class="eco-pill" aria-hidden="true">21-sonli BHMS</span>
               <span class="eco-pill" aria-hidden="true">MHXS / IFRS</span>
-              <span class="eco-pill" aria-hidden="true">Yangi MHMS (NSFO)</span>
+              <span class="eco-pill" aria-hidden="true">Yangi MHMS</span>
               <span class="eco-pill" aria-hidden="true">EHF / Soliq QQS</span>
-              <span class="eco-pill" aria-hidden="true">KATM Kredit Byurosi</span>
+              <span class="eco-pill" aria-hidden="true">KATM Byuro</span>
               <span class="eco-pill" aria-hidden="true">MB Sandbox 2.0</span>
-              <span class="eco-pill" aria-hidden="true">On-Premise Linux</span>
+              <span class="eco-pill" aria-hidden="true">Bank ichki serveri</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Platform & Sovereign Deployment Section -->
-    <section class="section" id="platforma">
+    <!-- Platform Section -->
+    <section class="section reveal" id="platforma">
       <div class="container">
         <div class="section-head-center">
-          <span class="eyebrow">PLATFORMA ARXITEKTURASI</span>
-          <h2>Har qanday bank infratuzilmasida ishlaydigan deterministik AI risk platformasi</h2>
+          <span class="eyebrow">PLATFORMA</span>
+          <h2>Har qanday bank tizimida ishlaydigan shaffof qarorlar platformasi</h2>
           <p>
-            Bank serveri (On-Premise), yopiq xususiy bulut yoki havo bo‘shliqli (Air-Gapped) muhitda o‘rnating. Moliyaviy fayllaringiz tashqi serverlarga chiqmaydi — barcha arifmetikani Python bajaradi.
+            Bankning o‘z serverida yoki xususiy bulutda o‘rnating. Moliyaviy fayllaringiz tashqariga chiqmaydi — barcha hisob-kitoblar aniq matematik formulalar asosida bajariladi.
           </p>
         </div>
 
-        <!-- 1 + 3 Bento Grid -->
         <div class="platform-bento">
-          <!-- Full-width interactive pipeline card -->
+          <!-- Top Wide Card: Interactive 4-Step Visual Flow -->
           <article class="bento-card bento-wide">
             <div class="bento-wide-left">
-              <span class="eyebrow-muted">QARORLAR ZANJIRI</span>
-              <h3>21-sonli BHMS dan tayyor Credit Memo gacha shaffof quvur</h3>
-              <p>
-                Har bir bosqichni bosing va ichidagi haqiqiy deterministik hisob-kitob hamda Audit Trail tuzilishini ko‘ring.
-              </p>
+              <span class="eyebrow-muted">ISHLASH JARAYONI</span>
+              <h3>4 bosqichda 1C faylidan bank qarorigacha</h3>
+              <p>Har bir bosqichni bosing va mijoz fayli qanday qilib tayyor kredit qaroriga aylanishini ko‘ring.</p>
               <div class="deploy-pills">
-                <span class="deploy-pill">On-Premise Docker</span>
-                <span class="deploy-pill">PostgreSQL</span>
-                <span class="deploy-pill">FastAPI + WeasyPrint</span>
+                <span class="deploy-pill">Bank ichki serveri</span>
+                <span class="deploy-pill">To‘liq Audit Trail</span>
               </div>
             </div>
 
             <div class="bento-wide-right">
               <div class="node-canvas" role="tablist" aria-label="Platforma bosqichlari">
                 <button type="button" class="flow-node is-selected" data-node="input">
-                  <span class="node-type">KIRISH</span>
-                  <strong>1C 8.3 + Bank</strong>
-                  <small>.xlsx / .csv</small>
+                  <span class="node-type">1-QADAM</span>
+                  <strong>1C Yuklash</strong>
+                  <small>Oborotka va bank</small>
                 </button>
                 <span class="node-arrow" aria-hidden="true">→</span>
                 <button type="button" class="flow-node" data-node="acca">
-                  <span class="node-type">1-YADRO · ACCA</span>
-                  <strong>MHXS Mapping</strong>
-                  <small>Balans ±0.1%</small>
+                  <span class="node-type">2-QADAM</span>
+                  <strong>MHXS Hisobot</strong>
+                  <small>Balans tekshiruvi</small>
                 </button>
                 <span class="node-arrow" aria-hidden="true">→</span>
                 <button type="button" class="flow-node" data-node="cfa">
-                  <span class="node-type">2-YADRO · CFA</span>
-                  <strong>Skoring 0–1000</strong>
-                  <small>Z'' + Stress-Test</small>
+                  <span class="node-type">3-QADAM</span>
+                  <strong>CFA Skoring</strong>
+                  <small>0–1000 reyting</small>
                 </button>
                 <span class="node-arrow" aria-hidden="true">→</span>
                 <button type="button" class="flow-node" data-node="output">
-                  <span class="node-type">NATIJA</span>
-                  <strong>Credit Memo PDF</strong>
-                  <small>Maks. Limit</small>
+                  <span class="node-type">4-QADAM</span>
+                  <strong>Kredit Qarori</strong>
+                  <small>Limit va xulosa</small>
                 </button>
               </div>
 
-              <div class="node-inspector" id="nodeInspector">
+              <!-- Clean Human-Readable Summary (NO raw JSON) -->
+              <div class="node-summary-card" id="nodeSummaryCard">
                 <div class="inspector-head">
-                  <span class="mono" id="inspectorTitle">STEP 01 · 1C 8.3 Oborotka &amp; Bank Ko‘chirmasi</span>
-                  <span class="badge-emerald" id="inspectorBadge">Python Parser</span>
+                  <strong id="inspectorTitle">1-qadam · 1C 8.3 va bank ma’lumotlarini yuklash</strong>
+                  <span class="status-pill-ok" id="inspectorBadge">1 daqiqa</span>
                 </div>
-                <pre class="inspector-code" id="inspectorCode">{
-  "source": "1C_8.3_oborotka.xlsx",
-  "columns": ["schyot", "nomi", "bosh_D_K", "davr_D_K", "oxir_D_K"],
-  "bank_statement": "12_oy_aylanma.csv",
-  "loan_request": { "amount": 250000, "rate": "22%", "term": "36 oy" }
-}</pre>
+                <p class="inspector-desc" id="inspectorDesc">
+                  Foydalanuvchi 1C oborotkasini, 12 oylik bank ko‘chirmasini va kredit so‘rovining 4 ta asosiy parametrini kiritadi.
+                </p>
+                <div class="inspector-chips" id="inspectorChips">
+                  <div class="ins-chip"><span>Kirish fayli</span><strong>1C 8.3 (.xlsx / .csv)</strong></div>
+                  <div class="ins-chip"><span>Bank tahlili</span><strong>12 oylik aylanma</strong></div>
+                  <div class="ins-chip"><span>Kredit so‘rovi</span><strong>Summa · Foiz · Muddat</strong></div>
+                </div>
               </div>
             </div>
           </article>
 
-          <!-- Bottom 3 cards -->
+          <!-- Card 1: Stress Test -->
           <article class="bento-card">
             <div class="bento-card-head">
-              <h3>Stress-Testni oldindan sinang</h3>
-              <p>Tushum −20% tushsa yoki foiz +3% oshsa, qarz to‘lash qobiliyati saqlanishini tekshiring.</p>
+              <h3>Stress-testni oldindan sinang</h3>
+              <p>Tushum tushsa yoki foiz oshsa, biznes qarzni to‘lay olishini bir klikda tekshiring.</p>
             </div>
-            <div class="stress-widget">
+            <div class="inner-white-card">
               <div class="seg-buttons" role="group" aria-label="Stress ssenariylari">
                 <button type="button" class="seg-btn is-active" data-stress="base">Bazaviy</button>
                 <button type="button" class="seg-btn" data-stress="rev">Sotuv −20%</button>
@@ -451,66 +382,61 @@
                   <strong class="mono" id="stressDebtVal">2.10x</strong>
                 </div>
               </div>
-              <div class="stress-status" id="stressStatus">Holat: Minimal 1.10x shartidan o‘tdi ✓</div>
+              <div class="stress-status" id="stressStatus">Minimal 1.10x talabidan o‘tdi ✓</div>
             </div>
           </article>
 
+          <!-- Card 2: Audit Trail -->
           <article class="bento-card">
             <div class="bento-card-head">
-              <h3>To‘liq Audit Trail va Validatsiya</h3>
-              <p>Har bir MHXS qatorini bosganda uning ortidagi 1C schyotlari ko‘rinadi. Farq &gt; 0.1% da ogohlantirish.</p>
+              <h3>To‘liq Audit Trail</h3>
+              <p>Har bir MHXS qatorini bosganda uning ortidagi aniq 1C schyotlari ko‘rinadi.</p>
             </div>
-            <div class="audit-widget">
+            <div class="inner-white-card audit-list">
               <button type="button" class="audit-item is-open" data-audit="ppe">
                 <div class="audit-main">
-                  <span>PPE (IAS 16)</span>
+                  <span>Asosiy vositalar (IAS 16)</span>
                   <strong class="mono">$482,400</strong>
                 </div>
                 <div class="audit-detail mono">0100 ($610,000) − 0200 ($127,600)</div>
               </button>
               <button type="button" class="audit-item" data-audit="debt">
                 <div class="audit-main">
-                  <span>Jami Qarz (ST + LT)</span>
+                  <span>Jami qarz majburiyati</span>
                   <strong class="mono">$310,000</strong>
                 </div>
                 <div class="audit-detail mono">6800 ($95,000) + 7800 ($215,000)</div>
               </button>
               <button type="button" class="audit-item" data-audit="equity">
                 <div class="audit-main">
-                  <span>Xususiy Kapital</span>
+                  <span>Xususiy kapital</span>
                   <strong class="mono">$540,000</strong>
                 </div>
-                <div class="audit-detail mono">8300 ($200k) + 8700 Taqsimlanmagan ($340k)</div>
+                <div class="audit-detail mono">8300 ($200k) + 8700 Foyda ($340k)</div>
               </button>
             </div>
           </article>
 
+          <!-- Card 3: Accuracy & Security -->
           <article class="bento-card">
             <div class="bento-card-head">
-              <h3>Gibrid Arxitektura: Python + LLM</h3>
-              <p>Moliyaviy mahsulotda LLM raqam hisoblamaydi — mas’uliyat qat’iy ajratilgan.</p>
+              <h3>Aniqlik va Xavfsizlik</h3>
+              <p>Moliyaviy raqamlar taxmin qilinmaydi — faqat aniq formula va yopiq server.</p>
             </div>
-            <div class="hybrid-widget">
-              <div class="hybrid-box python">
-                <div class="hyb-title">
-                  <strong>Python (pandas / numpy)</strong>
-                  <span class="badge-emerald">100% Deterministik</span>
+            <div class="inner-white-card safety-list">
+              <div class="safety-row">
+                <div>
+                  <strong>100% Aniq formula hisobi</strong>
+                  <small>AI arifmetika hisoblamaydi — faqat matnli xulosa yozadi</small>
                 </div>
-                <ul>
-                  <li>21-BHMS → MHXS yig‘indilar &amp; balans</li>
-                  <li>DSCR, Debt/EBITDA, Altman Z''-Score</li>
-                  <li>Annuitet maksimal limit hisobi</li>
-                </ul>
+                <span class="status-pill-ok">Nol xato</span>
               </div>
-              <div class="hybrid-box llm">
-                <div class="hyb-title">
-                  <strong>LLM API (Structured JSON)</strong>
-                  <span class="pill-soft-blue">Faqat 2 vazifa</span>
+              <div class="safety-row">
+                <div>
+                  <strong>Bank serverida ishlash</strong>
+                  <small>Mijoz 1C va bank ma’lumotlari tashqariga chiqmaydi</small>
                 </div>
-                <ul>
-                  <li>Noma’lum 1C schyotini taxmin qilish</li>
-                  <li>Tayyor raqamlardan Credit Memo yozish</li>
-                </ul>
+                <span class="pill-soft-blue">Lokal</span>
               </div>
             </div>
           </article>
@@ -519,69 +445,68 @@
     </section>
 
     <!-- Impact Metrics Banner -->
-    <section class="section section-tight">
+    <section class="section section-tight reveal">
       <div class="container">
         <div class="stats-banner">
-          <h2>Bank va audit jarayonlarida o‘lchanadigan tezlik va aniqlik</h2>
+          <h2>Bank va audit jarayonlarida sezilarli tezlik</h2>
           <div class="stats-grid">
             <div class="stat-item">
               <div class="stat-num">10 daq</div>
-              <div class="stat-desc">1C faylidan tayyor MHXS hisoboti va Credit Memo gacha (2–4 hafta o‘rniga)</div>
+              <div class="stat-desc">2–4 haftalik qo‘lda tahlil o‘rniga</div>
             </div>
             <div class="stat-item">
               <div class="stat-num">100%</div>
-              <div class="stat-desc">Deterministik Python arifmetikasi — AI gallyutsinatsiyasisiz aniq formulalar</div>
+              <div class="stat-desc">Aniq formula bilan deterministik hisob</div>
             </div>
             <div class="stat-item">
               <div class="stat-num">40%</div>
-              <div class="stat-desc">Global AI skoring analoglarida muammoli kreditlarni (NPL) qisqartirish salohiyati</div>
+              <div class="stat-desc">Muammoli kreditlarni qisqartirish salohiyati</div>
             </div>
             <div class="stat-item">
               <div class="stat-num">0.1%</div>
-              <div class="stat-desc">Aktiv va Passiv balans og‘ishini avtomatik ushlash validatsiya chegarasi</div>
+              <div class="stat-desc">Balans og‘ishini avtomatik ushlash aniqligi</div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Interactive Use Cases & Live CFA Simulator -->
-    <section class="section" id="holatlar">
+    <!-- Interactive Use Cases & Live Calculator -->
+    <section class="section reveal" id="holatlar">
       <div class="container">
         <div class="section-head-left" id="simulyator">
-          <span class="eyebrow">QO‘LLANISH SOHALARI VA JONLI SIMULYATOR</span>
+          <span class="eyebrow">QO‘LLANISH SOHALARI</span>
           <h2>
-            Moliya tashkilotlari FinBridge AI dan nima uchun foydalanadi.
-            <span class="muted-inline">1C yuklashdan kredit qarorigacha.</span>
+            FinBridge AI nimalarni avtomatlashtiradi.
+            <span class="muted-inline">Hisobotdan kredit qarorigacha.</span>
           </h2>
         </div>
 
         <div class="uc-shell">
-          <div class="uc-tabs" role="tablist" aria-label="Platforma modullari">
-            <button type="button" class="uc-tab is-active" role="tab" aria-selected="true" data-uc="ifrs">MHXS Transformatsiya</button>
-            <button type="button" class="uc-tab" role="tab" aria-selected="false" data-uc="cfa">CFA Kredit-Skoring</button>
-            <button type="button" class="uc-tab" role="tab" aria-selected="false" data-uc="simulator">Jonli CFA Simulyatori</button>
-            <button type="button" class="uc-tab" role="tab" aria-selected="false" data-uc="bank">Bank &amp; Muqobil Risk</button>
-            <button type="button" class="uc-tab" role="tab" aria-selected="false" data-uc="memo">Credit Memo &amp; Siyosat</button>
+          <div class="uc-tabs" role="tablist" aria-label="Platforma bo‘limlari">
+            <button type="button" class="uc-tab is-active" role="tab" aria-selected="true" data-uc="ifrs">MHXS Hisobot</button>
+            <button type="button" class="uc-tab" role="tab" aria-selected="false" data-uc="cfa">CFA Skoring</button>
+            <button type="button" class="uc-tab" role="tab" aria-selected="false" data-uc="simulator">Jonli Kalkulyator</button>
+            <button type="button" class="uc-tab" role="tab" aria-selected="false" data-uc="memo">Kredit Xulosasi</button>
           </div>
 
-          <!-- Panel 1: IFRS -->
+          <!-- Tab 1: IFRS -->
           <div class="uc-panel is-active" data-uc-panel="ifrs">
             <div class="uc-copy">
-              <h3>21-sonli BHMS dan MHXS va yangi MHMS ga xatosiz o‘tish</h3>
-              <p class="uc-lead">1C 8.3 oborotno-saldovaya vedomostini yuklang — tizim avtomatik mapping qiladi, noma’lum schyotlarni esa auditor tasdig‘i uchun ajratib ko‘rsatadi.</p>
+              <h3>21-sonli BHMS dan MHXS ga xatosiz o‘tish</h3>
+              <p class="uc-lead">1C oborotkasini yuklang — tizim schyotlarni xalqaro formatga yig‘adi va balans tengligini darhol tekshiradi.</p>
               <ul class="check-list">
-                <li><strong>Avtomatik Validatsiya:</strong> Jami Aktivlar == Majburiyatlar + Kapital tengligi 0.1% aniqlikda tekshiriladi.</li>
-                <li><strong>To‘liq Audit Trail:</strong> Har bir MHXS qatori qaysi 1C schyotlaridan yig‘ilgani 1 klikda ochiladi.</li>
-                <li><strong>Noma’lum schyotlar yordamchisi:</strong> Bazada yo‘q schyotlar uchun LLM JSON taklif beradi, oxirgi tasdiq auditorda qoladi.</li>
+                <li>Aktiv va Passiv balans og‘ishi 0.1% dan oshsa ogohlantiradi.</li>
+                <li>Har bir qatorning 1C manba schyotlari 1 klikda ochiladi.</li>
+                <li>Noma’lum schyotlar uchun taklif beradi, tasdiq auditorda qoladi.</li>
               </ul>
               <button type="button" class="btn-dark" data-open-demo>1C namunada sinash →</button>
             </div>
             <div class="uc-stage">
               <div class="stage-card">
                 <div class="stage-card-head">
-                  <strong>bhms_to_ifrs_map.json · Natija</strong>
-                  <span class="badge-emerald">Validatsiya: OK (0.00%)</span>
+                  <strong>MHXS Transformatsiya Natijasi</strong>
+                  <span class="status-pill-ok">Balans: 0.00% ✓</span>
                 </div>
                 <table class="ifrs-table">
                   <thead>
@@ -594,62 +519,57 @@
                   <tbody>
                     <tr>
                       <td class="mono">0100 − 0200</td>
-                      <td>Property, Plant &amp; Equipment (IAS 16)</td>
+                      <td>Asosiy vositalar (IAS 16)</td>
                       <td class="num mono">482,400</td>
                     </tr>
                     <tr>
                       <td class="mono">2800–2900</td>
-                      <td>Inventories (IAS 2)</td>
+                      <td>Tovar-moddiy zaxiralar (IAS 2)</td>
                       <td class="num mono">194,200</td>
                     </tr>
                     <tr>
                       <td class="mono">4000–4800</td>
-                      <td>Trade &amp; Other Receivables</td>
+                      <td>Debitor qarzdorlik</td>
                       <td class="num mono">148,000</td>
                     </tr>
                     <tr>
                       <td class="mono">5000–5500</td>
-                      <td>Cash &amp; Cash Equivalents</td>
+                      <td>Pul mablag‘lari</td>
                       <td class="num mono">65,400</td>
                     </tr>
                     <tr>
                       <td class="mono">6800 / 7800</td>
-                      <td>Short &amp; Long-Term Debt</td>
+                      <td>Qisqa va uzoq muddatli qarz</td>
                       <td class="num mono">310,000</td>
-                    </tr>
-                    <tr>
-                      <td class="mono">9000 / 9100</td>
-                      <td>Revenue / COGS (Gross Profit)</td>
-                      <td class="num mono">592,000</td>
                     </tr>
                   </tbody>
                 </table>
                 <div class="stage-foot-note">
-                  <span>Noma’lum schyot: <code class="mono">9435 — Boshqa operatsion xarajatlar</code></span>
-                  <span class="pill-soft-blue">Taklif: SG&amp;A (Tasdiqlash)</span>
+                  <span>Noma’lum schyot: <code class="mono">9435</code></span>
+                  <span class="pill-soft-blue">Taklif: Operatsion xarajat</span>
                 </div>
               </div>
             </div>
           </div>
 
-          <!-- Panel 2: CFA Scoring -->
+          <!-- Tab 2: CFA Scoring -->
           <div class="uc-panel" data-uc-panel="cfa" hidden>
             <div class="uc-copy">
-              <h3>"Qora quti" emas — CFA metodologiyasida tushuntiriladigan 0–1000 reyting</h3>
-              <p class="uc-lead">Har bir kredit arizasi 4 ta og‘irlik blokida baholanadi va Markaziy bank hamda auditorlar talabiga mos tushuntirish bilan chiqadi.</p>
+              <h3>Tushuntiriladigan 0–1000 CFA kredit reytingi</h3>
+              <p class="uc-lead">Har bir ariza 4 ta aniq blokda baholanadi — bank va Markaziy bank talabiga to‘liq mos.</p>
               <ul class="check-list">
-                <li><strong>Moliyaviy koeffitsiyentlar (40%):</strong> EBITDA, DSCR, Interest Coverage, Debt/EBITDA, Current Ratio.</li>
-                <li><strong>Stress-Test (25%):</strong> Tushum −20% va Foiz +3% shoklarida DSCR ≥ 1.10x saqlanishi.</li>
-                <li><strong>Altman Z''-Score (20%) &amp; Muqobil signallar (15%):</strong> Rivojlanayotgan bozorlar formulasi + bank aylanmasi barqarorligi.</li>
+                <li><strong>40% Moliyaviy koeffitsiyentlar:</strong> DSCR, Debt/EBITDA, Current Ratio.</li>
+                <li><strong>25% Stress-test:</strong> Sotuv −20% va foiz +3% shokiga chidamlilik.</li>
+                <li><strong>20% Altman Z'' + 15% Bank aylanmasi:</strong> Defolt xavfi va xaridor konsentratsiyasi.</li>
               </ul>
-              <button type="button" class="btn-dark" data-tab-jump="simulator">Jonli formulalarni sinash →</button>
+              <button type="button" class="btn-dark" data-tab-jump="simulator">Kalkulyatorda sinash →</button>
             </div>
             <div class="uc-stage">
               <div class="cfa-stage-grid">
                 <div class="stage-card">
                   <div class="stage-card-head">
-                    <strong>Skoring Og‘irliklari (1000 Ball)</strong>
-                    <span class="mono-tag">CFA L1–L3</span>
+                    <strong>Baholash Og‘irliklari (1000 ball)</strong>
+                    <span class="pill-soft-blue">CFA Metodologiyasi</span>
                   </div>
                   <div class="donut-layout">
                     <svg class="donut-svg" viewBox="0 0 120 120" aria-label="40 25 20 15 foizli skoring diagrammasi">
@@ -663,22 +583,22 @@
                     </svg>
                     <ul class="donut-legend">
                       <li><span class="sw sw-dark"></span>40% Koeffitsiyentlar (312/400)</li>
-                      <li><span class="sw sw-blue"></span>25% Stress-Test (205/250)</li>
-                      <li><span class="sw sw-green"></span>20% Altman Z''-Score (148/200)</li>
-                      <li><span class="sw sw-sky"></span>15% Bank &amp; Muqobil (100/150)</li>
+                      <li><span class="sw sw-blue"></span>25% Stress-test (205/250)</li>
+                      <li><span class="sw sw-green"></span>20% Altman Z'' (148/200)</li>
+                      <li><span class="sw sw-sky"></span>15% Bank signallari (100/150)</li>
                     </ul>
                   </div>
                 </div>
 
-                <div class="stage-card floating-decision">
+                <div class="stage-card">
                   <div class="stage-card-head">
                     <strong>Ariza #UZ-4082</strong>
-                    <span class="badge-emerald">Tasdiqlash (A−)</span>
+                    <span class="status-pill-ok">Tasdiqlash · A−</span>
                   </div>
                   <div class="decision-metrics">
                     <div><span>Altman Z''</span><strong class="mono">6.14 (Xavfsiz)</strong></div>
-                    <div><span>Maks. Limit</span><strong class="mono">$220,000</strong></div>
-                    <div><span>DSCR Stress A</span><strong class="mono">1.38x (O‘tdi)</strong></div>
+                    <div><span>Maks. limit</span><strong class="mono">$220,000</strong></div>
+                    <div><span>Stress-test DSCR</span><strong class="mono">1.38x (O‘tdi)</strong></div>
                     <div><span>Debt / EBITDA</span><strong class="mono">2.15x</strong></div>
                   </div>
                 </div>
@@ -686,17 +606,15 @@
             </div>
           </div>
 
-          <!-- Panel 3: LIVE INTERACTIVE CFA SCORING SIMULATOR -->
+          <!-- Tab 3: LIVE INTERACTIVE CFA CALCULATOR -->
           <div class="uc-panel" data-uc-panel="simulator" hidden>
             <div class="uc-copy">
-              <h3>Jonli CFA Kredit-Skoring va Maksimal Limit Simulyatori</h3>
-              <p class="uc-lead">
-                TZ dagi haqiqiy formulalar asosida ishlaydi: kredit summasi, foiz stavkasi, muddat va stress-test shoklarini o‘zgartirib natijani jonli ko‘ring.
-              </p>
+              <h3>Jonli CFA Kredit Kalkulyatori</h3>
+              <p class="uc-lead">Summa, foiz va stress-test shartlarini surib, reyting hamda maksimal xavfsiz kredit limitini real vaqtda ko‘ring.</p>
               <div class="sim-controls">
                 <div class="sim-field">
                   <div class="sim-label-row">
-                    <label for="simAmount">So‘ralayotgan kredit summasi</label>
+                    <label for="simAmount">Kredit summasi</label>
                     <strong class="mono" id="simAmountVal">$220,000</strong>
                   </div>
                   <input type="range" id="simAmount" min="50000" max="500000" step="10000" value="220000" />
@@ -704,7 +622,7 @@
 
                 <div class="sim-field">
                   <div class="sim-label-row">
-                    <label for="simRate">Yillik foiz stavkasi (%)</label>
+                    <label for="simRate">Yillik foiz stavkasi</label>
                     <strong class="mono" id="simRateVal">20%</strong>
                   </div>
                   <input type="range" id="simRate" min="12" max="30" step="1" value="20" />
@@ -712,48 +630,54 @@
 
                 <div class="sim-field">
                   <div class="sim-label-row">
-                    <label for="simTerm">Kredit muddati (oy)</label>
+                    <label for="simTerm">Kredit muddati</label>
                     <strong class="mono" id="simTermVal">36 oy</strong>
                   </div>
                   <input type="range" id="simTerm" min="12" max="60" step="6" value="36" />
                 </div>
 
-                <div class="sim-checks">
-                  <label class="sim-check">
-                    <input type="checkbox" id="simShockRev" />
-                    <span>Ssenariy A: Tushum −20% shoki</span>
+                <div class="sim-toggles">
+                  <label class="toggle-row">
+                    <span>Sotuv −20% stress-shoki</span>
+                    <span class="switch">
+                      <input type="checkbox" id="simShockRev" />
+                      <span class="slider-round"></span>
+                    </span>
                   </label>
-                  <label class="sim-check">
-                    <input type="checkbox" id="simShockRate" />
-                    <span>Ssenariy B: Foiz stavkasi +3% shoki</span>
+                  <label class="toggle-row">
+                    <span>Foiz stavkasi +3% shoki</span>
+                    <span class="switch">
+                      <input type="checkbox" id="simShockRate" />
+                      <span class="slider-round"></span>
+                    </span>
                   </label>
                 </div>
               </div>
-              <p class="sim-baseline mono">Bazaviy namuna: Tushum $1.70M · EBITDA $310k · Mavjud qarz $140k · Kapital $540k</p>
+              <p class="sim-baseline mono">Namuna biznes: Tushum $1.7M · EBITDA $310k · Mavjud qarz $140k</p>
             </div>
 
             <div class="uc-stage">
               <div class="stage-card sim-output-card">
                 <div class="sim-top-summary">
                   <div>
-                    <span class="micro-eyebrow">UMUMIY REYTING</span>
+                    <span class="eyebrow-inline">UMUMIY REYTING</span>
                     <div class="sim-score-line">
-                      <span class="mono sim-big" id="simTotalScore">778</span>
-                      <span class="score-denom">/ 1000</span>
-                      <span class="grade-pill" id="simGradePill">A</span>
+                      <span class="mono sim-big" id="simTotalScore">875</span>
+                      <span class="denom">/ 1000</span>
+                      <span class="grade-pill" id="simGradePill">AA</span>
                     </div>
                   </div>
                   <div class="sim-decision-box">
-                    <span class="micro-eyebrow">QAROR TAVSIYASI</span>
-                    <strong id="simDecisionText">Tasdiqlash (Standart shartlar)</strong>
+                    <span class="eyebrow-inline">TAVSIYA</span>
+                    <strong id="simDecisionText">Avtomatik tasdiqlash tavsiyasi</strong>
                   </div>
                 </div>
 
                 <div class="sim-kpi-grid">
                   <div class="sim-kpi">
                     <span>DSCR</span>
-                    <strong class="mono" id="simDscr">1.52x</strong>
-                    <small id="simDscrHint">Ideal ≥ 1.50x</small>
+                    <strong class="mono" id="simDscr">1.89x</strong>
+                    <small id="simDscrHint">Ideal (≥ 1.50x)</small>
                   </div>
                   <div class="sim-kpi">
                     <span>Debt / EBITDA</span>
@@ -767,107 +691,65 @@
                   </div>
                   <div class="sim-kpi highlight">
                     <span>Maks. Xavfsiz Limit</span>
-                    <strong class="mono" id="simMaxLimit">$285,000</strong>
-                    <small>DSCR ≥ 1.25x &amp; D/E ≤ 3.5x</small>
+                    <strong class="mono" id="simMaxLimit">$385,000</strong>
+                    <small>DSCR ≥ 1.25x shartida</small>
                   </div>
                 </div>
 
                 <div class="sim-breakdown">
                   <div class="sb-row">
-                    <span>CFA Koeffitsiyentlar (400)</span>
-                    <div class="sbar-track"><div class="sbar-fill" id="barCfa" style="width:82%"></div></div>
-                    <strong class="mono" id="valCfa">328</strong>
+                    <span>Koeffitsiyentlar (400)</span>
+                    <div class="sbar-track"><div class="sbar-fill" id="barCfa" style="width:90%"></div></div>
+                    <strong class="mono" id="valCfa">360</strong>
                   </div>
                   <div class="sb-row">
-                    <span>Stress-Test DSCR (250)</span>
-                    <div class="sbar-track"><div class="sbar-fill" id="barStress" style="width:76%"></div></div>
-                    <strong class="mono" id="valStress">190</strong>
+                    <span>Stress-test (250)</span>
+                    <div class="sbar-track"><div class="sbar-fill" id="barStress" style="width:94%"></div></div>
+                    <strong class="mono" id="valStress">235</strong>
                   </div>
                   <div class="sb-row">
-                    <span>Altman Z''-Score (200)</span>
-                    <div class="sbar-track"><div class="sbar-fill" id="barZ" style="width:85%"></div></div>
-                    <strong class="mono" id="valZ">170</strong>
+                    <span>Altman Z'' (200)</span>
+                    <div class="sbar-track"><div class="sbar-fill" id="barZ" style="width:92%"></div></div>
+                    <strong class="mono" id="valZ">185</strong>
                   </div>
                   <div class="sb-row">
-                    <span>Bank Muqobil Signallar (150)</span>
-                    <div class="sbar-track"><div class="sbar-fill" id="barAlt" style="width:60%"></div></div>
-                    <strong class="mono" id="valAlt">90</strong>
+                    <span>Bank signallari (150)</span>
+                    <div class="sbar-track"><div class="sbar-fill" id="barAlt" style="width:76%"></div></div>
+                    <strong class="mono" id="valAlt">115</strong>
                   </div>
                 </div>
               </div>
             </div>
           </div>
 
-          <!-- Panel 4: Alternative Data & Bank Statement -->
-          <div class="uc-panel" data-uc-panel="bank" hidden>
-            <div class="uc-copy">
-              <h3>Bank ko‘chirmasi va EHF asosida muqobil risk signallari (150 ball)</h3>
-              <p class="uc-lead">Faqat balans raqamlari yetarli emas — 12 oylik bank aylanmasi mijozning haqiqiy kassa barqarorligini ochib beradi.</p>
-              <ul class="check-list">
-                <li><strong>Aylanma barqarorligi:</strong> Oylik kirimlarning variatsiya koeffitsiyenti avtomatik hisoblanadi.</li>
-                <li><strong>Konsentratsiya riski:</strong> Bitta xaridorga bog‘liqlik &gt; 40% bo‘lsa avtomatik jarima balli qo‘llanadi.</li>
-                <li><strong>Manfiy kassa kunlari &amp; EHF QQS:</strong> Likvidlik uzilishlari va soliq xavf-reytingi skoringga kiradi.</li>
-              </ul>
-              <button type="button" class="btn-dark" data-open-demo>Bank integratsiyasini ko‘rish →</button>
-            </div>
-            <div class="uc-stage">
-              <div class="stage-card">
-                <div class="stage-card-head">
-                  <strong>12 oylik Bank Aylanmasi Tahlili</strong>
-                  <span class="badge-emerald">Variatsiya: 14.2% (Barqaror)</span>
-                </div>
-                <div class="bank-bars" aria-hidden="true">
-                  <div class="bbar" style="height:52%"><span>Yan</span></div>
-                  <div class="bbar" style="height:58%"><span>Fev</span></div>
-                  <div class="bbar" style="height:64%"><span>Mar</span></div>
-                  <div class="bbar" style="height:60%"><span>Apr</span></div>
-                  <div class="bbar" style="height:72%"><span>May</span></div>
-                  <div class="bbar" style="height:76%"><span>Iyn</span></div>
-                  <div class="bbar" style="height:70%"><span>Iyl</span></div>
-                  <div class="bbar" style="height:80%"><span>Avg</span></div>
-                  <div class="bbar" style="height:86%"><span>Sen</span></div>
-                  <div class="bbar" style="height:82%"><span>Okt</span></div>
-                  <div class="bbar" style="height:90%"><span>Noy</span></div>
-                  <div class="bbar" style="height:94%"><span>Dek</span></div>
-                </div>
-                <div class="bank-signals">
-                  <div class="bsig"><span>Top-1 xaridor ulushi</span><strong class="mono">24.0% (&lt;40% chegara)</strong></div>
-                  <div class="bsig"><span>Manfiy kassa kunlari (12 oy)</span><strong class="mono">2 kun</strong></div>
-                  <div class="bsig"><span>EHF QQS xavf-reytingi</span><strong class="mono ok">Yashil (Past risk)</strong></div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Panel 5: Credit Memo & Policy Builder -->
+          <!-- Tab 4: Credit Memo -->
           <div class="uc-panel" data-uc-panel="memo" hidden>
             <div class="uc-copy">
-              <h3>Bank-Ready Credit Memo (PDF) va Kodsiz Risk Siyosati</h3>
-              <p class="uc-lead">Kredit qo‘mitasi uchun tayyor PDF xulosa va rad etilgan mijozlar uchun reytingni oshirish bo‘yicha amaliy reja avtomatik shakllanadi.</p>
+              <h3>Bank uchun tayyor Credit Memo va Kredit Pasporti</h3>
+              <p class="uc-lead">Kredit qo‘mitasi uchun tushunarli PDF xulosa va rad etilgan mijozlar uchun reytingni oshirish rejasi avtomatik tayyorlanadi.</p>
               <ul class="check-list">
-                <li><strong>WeasyPrint PDF Eksport:</strong> Barcha koeffitsiyentlar, Audit Trail va xulosa 1 bosishda PDF ga chiqadi.</li>
-                <li><strong>Tadbirkor uchun “Kredit Pasporti”:</strong> Reyting &lt; 650 bo‘lsa, aynan qaysi ko‘rsatkichni tuzatish kerakligi yoziladi.</li>
-                <li><strong>No-Code Policy Builder:</strong> Bank har bir tarmoq uchun DSCR va Z'' chegaralarini kodsiz sozlaydi.</li>
+                <li>12 oylik bank aylanmasi barqarorligi va xaridor konsentratsiyasi (&gt; 40% nazorati).</li>
+                <li>Kredit qo‘mitasi uchun 1 betlik tayyor Credit Memo PDF.</li>
+                <li>Har bir tarmoq uchun DSCR va Z'' chegaralarini kodsiz sozlash.</li>
               </ul>
-              <button type="button" class="btn-dark" data-open-demo>Credit Memo namunasini olish →</button>
+              <button type="button" class="btn-dark" data-open-demo>Namuna PDF so‘rash →</button>
             </div>
             <div class="uc-stage">
               <div class="stage-card memo-preview">
                 <div class="memo-header">
                   <div>
-                    <span class="micro-eyebrow">BANK-READY CREDIT MEMO</span>
+                    <span class="eyebrow-inline">BANK-READY CREDIT MEMO</span>
                     <h4>"Tashkent Textile Export" MCHJ</h4>
                   </div>
                   <span class="grade-pill">A− · 765/1000</span>
                 </div>
                 <div class="memo-body">
-                  <p><strong>1. Xulosa:</strong> $220,000 miqdoridagi 36 oylik kredit so‘rovi tasdiqlashga tavsiya etiladi. Bazaviy DSCR <strong>1.52x</strong> va tushum −20% stress-testida <strong>1.22x</strong> darajada saqlanadi.</p>
+                  <p><strong>1. Xulosa:</strong> $220,000 miqdoridagi 36 oylik kredit tasdiqlashga tavsiya etiladi. Bazaviy DSCR <strong>1.52x</strong>, tushum −20% stress-testida <strong>1.22x</strong>.</p>
                   <p><strong>2. Kuchli tomonlar:</strong> Altman Z'' = <strong>6.18</strong> (xavfsiz zona), 1C balans og‘ishi 0.00%, Top-1 xaridor ulushi 24%.</p>
-                  <p><strong>3. Tavsiya sharti:</strong> Aylanma hisobni bankda saqlash va choraklik MHXS monitoringi.</p>
                 </div>
                 <div class="memo-footer">
-                  <span class="mono">PDF · Audit Trail biriktirilgan</span>
-                  <button type="button" class="btn-tiny" data-open-demo>Namuna PDF so‘rash</button>
+                  <span class="mono">Audit Trail ilova qilingan</span>
+                  <button type="button" class="btn-tiny" data-open-demo>PDF yuklab olish</button>
                 </div>
               </div>
             </div>
@@ -877,20 +759,19 @@
     </section>
 
     <!-- Regional Footprint & Regulatory Timing -->
-    <section class="section" id="hudud">
+    <section class="section reveal" id="hudud">
       <div class="container">
         <div class="region-header">
           <div>
-            <span class="eyebrow">BOZOR VA HUQUQIY TURTKI</span>
-            <h2>O‘zbekistondan boshlab MDH bo‘ylab yagona 1C va MHXS infratuzilmasi</h2>
+            <span class="eyebrow">BOZOR VA VAQT</span>
+            <h2>O‘zbekistondan boshlab MDH bo‘ylab yagona 1C/MHXS bozori</h2>
           </div>
           <p class="region-desc">
-            Prezidentning <strong>2025-yil 15-sentabrdagi PQ–282-son qarori</strong>ga muvofiq <strong>2027-yil 1-yanvardan</strong> PIE tashkilotlar majburiy MHXS ga, boshqa bizneslar yangi MHMS ga o‘tmoqda. Markaziy bankning <strong>2026–2030 Milliy FinTech Strategiyasi</strong> (~39 mln aholi, 2026 H1 da 8.5% real YaIM o‘sishi, \$1 mlrd investitsiya maqsadi va Sandbox 2.0) bilan bozor jadal raqamlashmoqda.
+            Prezidentning <strong>2025-yil 15-sentabrdagi PQ–282-son qarori</strong>ga ko‘ra <strong>2027-yil 1-yanvardan</strong> PIE tashkilotlar majburiy MHXS ga, bizneslar yangi MHMS ga o‘tadi. Markaziy bankning <strong>2026–2030 Milliy FinTech Strategiyasi</strong> (~39 mln aholi, 8.5% real YaIM o‘sishi, $1 mlrd investitsiya maqsadi) bu jarayonni jadallashtirmoqda.
           </p>
         </div>
 
         <div class="map-card">
-          <!-- Dotted SVG Regional Map (Azerbaijan -> Uzbekistan -> Kazakhstan -> Kyrgyzstan) -->
           <div class="map-visual">
             <svg viewBox="0 0 880 340" class="dotted-map" aria-label="O‘zbekiston va MDH bozor xaritasi">
               <defs>
@@ -910,45 +791,35 @@
               </defs>
 
               <g mask="url(#softMask)">
-                <!-- Background continent dot field -->
                 <rect x="20" y="20" width="840" height="300" fill="url(#dotGridBg)" opacity="0.65"/>
-
-                <!-- Azerbaijan cluster -->
-                <path d="M95 190 Q125 168 158 185 Q172 215 142 238 Q108 236 95 190 Z" fill="url(#dotGridBlue)" opacity="0.72"/>
-                <!-- Kazakhstan wide cluster -->
-                <path d="M250 76 Q380 42 545 55 Q685 68 745 125 Q690 170 570 164 Q445 175 315 152 Q245 130 250 76 Z" fill="url(#dotGridBlue)" opacity="0.58"/>
-                <!-- Uzbekistan central highlight cluster -->
+                <path d="M95 190 Q125 168 158 185 Q172 215 142 238 Q108 236 95 190 Z" fill="url(#dotGridBlue)" opacity="0.7"/>
+                <path d="M250 76 Q380 42 545 55 Q685 68 745 125 Q690 170 570 164 Q445 175 315 152 Q245 130 250 76 Z" fill="url(#dotGridBlue)" opacity="0.55"/>
                 <path d="M350 165 Q440 155 510 185 Q548 212 525 245 Q450 255 375 232 Q332 206 350 165 Z" fill="url(#dotGridBlue)"/>
-                <!-- Kyrgyzstan cluster -->
-                <path d="M555 178 Q625 162 678 186 Q675 225 612 232 Q558 220 555 178 Z" fill="url(#dotGridBlue)" opacity="0.72"/>
+                <path d="M555 178 Q625 162 678 186 Q675 225 612 232 Q558 220 555 178 Z" fill="url(#dotGridBlue)" opacity="0.7"/>
 
-                <!-- Connection lines -->
                 <path d="M135 205 Q290 218 440 205" stroke="#4B89E2" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
                 <path d="M440 205 Q495 150 530 112" stroke="#4B89E2" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
                 <path d="M440 205 Q535 200 612 198" stroke="#4B89E2" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
-
-                <!-- Center pulse on Uzbekistan -->
                 <circle cx="440" cy="205" r="14" fill="#3A6EC0" fill-opacity="0.18"/>
                 <circle cx="440" cy="205" r="6" fill="#3A6EC0"/>
               </g>
             </svg>
 
-            <!-- Floating Country Pills -->
             <div class="map-pill pill-az">
               <span class="flag-dot">AZ</span>
-              <div><strong>Ozarbayjon</strong><small>2-bosqich · 1C &amp; MHXS</small></div>
+              <div><strong>Ozarbayjon</strong><small>1C &amp; MHXS bozori</small></div>
             </div>
             <div class="map-pill pill-kz">
               <span class="flag-dot">KZ</span>
-              <div><strong>Qozog‘iston</strong><small>2-bosqich · Yagona 1C bozori</small></div>
+              <div><strong>Qozog‘iston</strong><small>2-bosqich kengayish</small></div>
             </div>
             <div class="map-pill pill-uz is-primary">
               <span class="flag-dot">UZ</span>
-              <div><strong>O‘zbekiston (Markaz)</strong><small>34–35 Bank · 142 MMT · 176+ Audit</small></div>
+              <div><strong>O‘zbekiston (Markaz)</strong><small>35 Bank · 142 MMT · 176+ Audit</small></div>
             </div>
             <div class="map-pill pill-kg">
               <span class="flag-dot">KG</span>
-              <div><strong>Qirg‘iziston</strong><small>2-bosqich · SME kreditlash</small></div>
+              <div><strong>Qirg‘iziston</strong><small>SME kreditlash</small></div>
             </div>
           </div>
         </div>
@@ -956,25 +827,25 @@
     </section>
 
     <!-- Pre-Footer Demo CTA Banner -->
-    <section class="section section-tight">
+    <section class="section section-tight reveal">
       <div class="container">
         <div class="cta-banner">
           <div class="cta-left">
             <h2>O‘z 1C faylingizda sinab ko‘ring</h2>
-            <p>Bitta anonimlashtirilgan 1C oborotkani olib keling — 20 daqiqalik uchrashuvda MHXS hisobot va CFA Credit Memo qanday chiqishini jonli ko‘rsatamiz.</p>
+            <p>Bitta anonimlashtirilgan 1C oborotkani olib keling — 20 daqiqada MHXS hisobot va kredit xulosasi qanday chiqishini ko‘rsatamiz.</p>
             <button type="button" class="btn-blue-pill" data-open-demo>20 daqiqalik demo band qilish</button>
           </div>
           <div class="cta-right">
             <div class="cta-preview-card">
               <div class="stage-card-head">
-                <strong>FinBridge Assistant</strong>
-                <span class="badge-emerald">Tayyor</span>
+                <strong>FinBridge Xulosa</strong>
+                <span class="status-pill-ok">Tayyor</span>
               </div>
               <div class="cta-chat-msg">
-                "PQ–282 bo‘yicha 1C oborotka tekshirildi. Balans og‘ishi 0.00%. Kredit reytingi: <strong>A− (765/1000)</strong>. Maksimal xavfsiz limit: <strong>\$220,000</strong>."
+                1C oborotka tekshirildi. Balans og‘ishi 0.00%. Reyting: <strong>A− (765/1000)</strong>. Maksimal xavfsiz limit: <strong>$220,000</strong>.
               </div>
               <div class="cta-chat-foot">
-                <span class="mono">DSCR: 1.52x → Stress: 1.22x</span>
+                <span class="mono">DSCR: 1.52x · Stress: 1.22x</span>
                 <span class="pill-soft-blue">PDF Eksport</span>
               </div>
             </div>
@@ -983,62 +854,53 @@
       </div>
     </section>
 
-    <!-- Insights / Blog Band (#EEF4FC soft gradient like Synapse "In the news") -->
-    <section class="section section-news" id="tahlil">
+    <!-- Insights / Blog Band (Borderless Synapse Editorial Style) -->
+    <section class="section section-news reveal" id="tahlil">
       <div class="container">
         <div class="news-header">
           <div>
             <span class="eyebrow">TAHLIL VA METODOLOGIYA</span>
-            <h2>MHXS, CFA skoring va regulyatsiya bo‘yicha qisqa tahlillar</h2>
+            <h2>MHXS, kredit risk va regulyatsiya, sodda tilda</h2>
           </div>
-          <a href="#holatlar" class="text-link-blue" data-tab-jump="simulator">Simulyatorni ochish →</a>
+          <a href="#holatlar" class="text-link-blue" data-tab-jump="simulator">Kalkulyatorni ochish →</a>
         </div>
 
         <div class="news-grid">
-          <article class="news-card" data-article="pq282">
-            <div class="news-thumb thumb-1">
-              <span class="news-cat">REGULYATSIYA · 2027</span>
-              <div class="thumb-graphic mono">PQ–282 → PIE / MHMS</div>
+          <article class="editorial-card" data-article="pq282" tabindex="0">
+            <div class="editorial-thumb thumb-ice">
+              <span class="thumb-tag">PQ–282 · 2027</span>
+              <div class="thumb-title">Majburiy MHXS va Yangi MHMS</div>
             </div>
-            <h3>2027-yil 1-yanvar: PQ–282 asosida PIE va KOB qanday hisobotga o‘tadi?</h3>
-            <p>1C 8.3 dagi 21-sonli BHMS schyotlarini MHXS va yangi MHMS ga o‘tkazishda auditorlar duch keladigan 5 ta asosiy to‘siq.</p>
-            <div class="news-meta">
-              <span>ACCA Qatlami · 4 daq o‘qish</span>
-              <span class="news-open">O‘qish ↗</span>
-            </div>
+            <span class="editorial-cat">Regulyatsiya</span>
+            <h3>2027-yil 1-yanvar: PIE va bizneslar qanday hisobotga o‘tadi?</h3>
+            <p>1C dagi 21-sonli BHMS schyotlarini MHXS va yangi milliy standartga o‘tkazishdagi asosiy qadamlar.</p>
           </article>
 
-          <article class="news-card" data-article="hybrid">
-            <div class="news-thumb thumb-2">
-              <span class="news-cat">ARXITEKTURA</span>
-              <div class="thumb-graphic mono">Python ≠ LLM Math</div>
+          <article class="editorial-card" data-article="hybrid" tabindex="0">
+            <div class="editorial-thumb thumb-navy">
+              <span class="thumb-tag">ARXITEKTURA</span>
+              <div class="thumb-title">Aniq Formula + AI Xulosa</div>
             </div>
-            <h3>Nega moliyaviy skoringda AI hech qachon arifmetika hisoblamasligi kerak?</h3>
-            <p>Deterministik pandas hisob-kitobi va JSON rejimdagi LLM ni qat’iy ajratish orqali nol gallyutsinatsiyaga erishish.</p>
-            <div class="news-meta">
-              <span>Muhandislik · 5 daq o‘qish</span>
-              <span class="news-open">O‘qish ↗</span>
-            </div>
+            <span class="editorial-cat">Xavfsizlik</span>
+            <h3>Nega AI moliyada raqamlarni taxmin qilmasligi kerak?</h3>
+            <p>Matematik hisobni deterministik dvigatelga, matnli tushuntirishni esa til modeliga ajratish afzalligi.</p>
           </article>
 
-          <article class="news-card" data-article="altman">
-            <div class="news-thumb thumb-3">
-              <span class="news-cat">CFA METODOLOGIYA</span>
-              <div class="thumb-graphic mono">Z'' &gt; 5.85 · DSCR</div>
+          <article class="editorial-card" data-article="altman" tabindex="0">
+            <div class="editorial-thumb thumb-soft">
+              <span class="thumb-tag">CFA SKORING</span>
+              <div class="thumb-title">Altman Z'' &amp; Stress-Test</div>
             </div>
-            <h3>Rivojlanayotgan bozorlar uchun Altman Z''-Score va Stress-Test kalibrlash</h3>
-            <p>O‘zbekiston xususiy kompaniyalarida −20% tushum va +3% foiz shoki orqali real defolt xavfini aniqlash.</p>
-            <div class="news-meta">
-              <span>Kredit Risk · 4 daq o‘qish</span>
-              <span class="news-open">O‘qish ↗</span>
-            </div>
+            <span class="editorial-cat">Kredit Risk</span>
+            <h3>Xususiy kompaniyalarda defolt xavfini aniq o‘lchash</h3>
+            <p>Sotuv −20% va foiz +3% shoklari orqali biznesning haqiqiy qarz to‘lash quvvatini tekshirish.</p>
           </article>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Enterprise Footer -->
+  <!-- Minimal Enterprise Footer -->
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
@@ -1054,49 +916,38 @@
             </svg>
             <span class="brand-text">
               <span class="brand-name">FINBRIDGE</span>
-              <span class="brand-sub">AI PLATFORM</span>
+              <span class="brand-sub">AI</span>
             </span>
           </a>
-          <p>O‘zbekiston va MDH banklari, MMTlar va auditorlik firmalari uchun deterministik MHXS transformatsiya hamda CFA kredit-skoring platformasi.</p>
-          <button type="button" class="text-link-blue footer-cta" data-open-demo>Bog‘lanish va pilot so‘rash →</button>
+          <p>O‘zbekiston va MDH banklari, MMTlar va auditorlik firmalari uchun MHXS hamda CFA kredit-skoring platformasi.</p>
+          <button type="button" class="text-link-blue footer-cta" data-open-demo>Bog‘lanish →</button>
         </div>
 
         <div class="footer-col">
           <h4>Platforma</h4>
-          <a href="#platforma">Doc &amp; IFRS Engine</a>
+          <a href="#platforma">MHXS Transformatsiya</a>
           <a href="#holatlar" data-tab-jump="cfa">CFA Kredit-Skoring</a>
-          <a href="#holatlar" data-tab-jump="simulator">Jonli Simulyator</a>
-          <a href="#platforma">On-Premise Docker</a>
+          <a href="#holatlar" data-tab-jump="simulator">Jonli Kalkulyator</a>
         </div>
 
         <div class="footer-col">
           <h4>Yechimlar</h4>
           <a href="#holatlar" data-tab-jump="ifrs">Auditorlik firmalari</a>
-          <a href="#holatlar" data-tab-jump="bank">Tijorat banklari &amp; MMT</a>
-          <a href="#holatlar" data-tab-jump="memo">Kredit Pasporti (PIE/SME)</a>
+          <a href="#holatlar" data-tab-jump="cfa">Tijorat banklari &amp; MMT</a>
+          <a href="#holatlar" data-tab-jump="memo">Kredit Pasporti</a>
         </div>
 
         <div class="footer-col">
           <h4>Standartlar</h4>
           <a href="#hudud">PQ–282 (2027 MHXS)</a>
           <a href="#hudud">21-sonli BHMS → IFRS</a>
-          <a href="#hudud">MB FinTech 2026–2030</a>
-        </div>
-
-        <div class="footer-col">
-          <h4>Kompaniya</h4>
-          <a href="ASSIGNMENTS.md" target="_blank">MVP 6 Assignment Rejasi</a>
           <a href="#tahlil">Metodologiya</a>
-          <a href="#" data-open-demo>Toshkent, O‘zbekiston</a>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span>© 2026 FinBridge AI. Barcha huquqlar himoyalangan.</span>
-        <div class="footer-legal">
-          <span>On-Premise Ready</span>
-          <span>Deterministik Python + JSON AI</span>
-        </div>
+        <span>© 2026 FinBridge AI · Toshkent, O‘zbekiston</span>
+        <span>On-Premise &amp; Deterministik Hisob</span>
       </div>
     </div>
   </footer>
@@ -1105,9 +956,9 @@
   <div class="modal-backdrop" id="demoModal" hidden>
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="demoModalTitle">
       <button type="button" class="modal-close" data-close-modal aria-label="Yopish">✕</button>
-      <span class="eyebrow">20 DAQIQALIK PILOT DEMO</span>
+      <span class="eyebrow">20 DAQIQALIK DEMO</span>
       <h3 id="demoModalTitle">FinBridge AI ni o‘z 1C faylingizda sinab ko‘ring</h3>
-      <p class="modal-sub">Tashkilotingiz turini tanlang — biz on-premise pilot va namuna Credit Memo PDF yuboramiz.</p>
+      <p class="modal-sub">Qisqa ma’lumot qoldiring — sizga test muhiti va namuna Credit Memo yuboramiz.</p>
 
       <form id="demoForm" class="demo-form" novalidate>
         <div class="form-group">
@@ -1119,18 +970,14 @@
           <select id="leadOrg" required>
             <option value="">Tanlang...</option>
             <option value="bank">Tijorat banki / MMT</option>
-            <option value="audit">Auditorlik / Buxgalteriya firmasi</option>
-            <option value="pie">PIE / O‘rta biznes (MHXS)</option>
+            <option value="audit">Auditorlik firmasi</option>
+            <option value="pie">PIE / O‘rta biznes</option>
             <option value="investor">Investor / Hamkor</option>
           </select>
         </div>
         <div class="form-group">
           <label for="leadContact">Telefon yoki Telegram *</label>
           <input type="text" id="leadContact" required placeholder="+998 90 123 45 67 yoki @username" />
-        </div>
-        <div class="form-group">
-          <label for="leadGoal">Asosiy qiziqish</label>
-          <input type="text" id="leadGoal" placeholder="Masalan: 1C → MHXS mapping va CFA skoring piloti" />
         </div>
         <p class="form-error" id="demoError" hidden>Iltimos, barcha majburiy maydonlarni to‘ldiring.</p>
         <button type="submit" class="btn-blue-pill btn-full">Demo so‘rovini yuborish →</button>
@@ -1139,7 +986,7 @@
       <div class="demo-success" id="demoSuccess" hidden>
         <div class="success-icon">✓</div>
         <h4>So‘rovingiz qabul qilindi!</h4>
-        <p id="demoSuccessMsg">Mutaxassisimiz 1 ish kuni ichida bog‘lanib, anonimlashtirilgan 1C test muhiti va namuna Credit Memo PDF ni taqdim etadi.</p>
+        <p id="demoSuccessMsg">Mutaxassisimiz 1 ish kuni ichida bog‘lanadi.</p>
         <button type="button" class="btn-dark" data-close-modal>Yopish</button>
       </div>
     </div>
@@ -1153,7 +1000,7 @@
       <h3 id="articleModalTitle">Sarlavha</h3>
       <div class="article-modal-body" id="articleModalBody"></div>
       <div class="article-modal-foot">
-        <button type="button" class="btn-dark" data-open-demo data-close-article>Shu mavzuda demo olish →</button>
+        <button type="button" class="btn-dark" data-open-demo>Shu mavzuda demo olish →</button>
       </div>
     </div>
   </div>
